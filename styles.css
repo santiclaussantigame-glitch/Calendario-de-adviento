@@ -1842,7 +1842,79 @@ dialog.festive-dialog::backdrop {
 
 /* Estado pausado por botón accesible del usuario */
 
-/* ---------- Secondary Content Toggle Styles ---------- */
+/* ── ESTRELLA DE NAVIDAD EN EL ÁRBOL (big-tree-left) ── */
+.big-tree-left::after {
+  content: "";
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 30px solid #ffd970; /* dorado */
+  filter: drop-shadow(0 0 8px #ffe08a);
+  animation: starGlow 2s ease-in-out infinite alternate;
+}
+@keyframes starGlow {
+  from { filter: drop-shadow(0 0 2px #ffd970); }
+  to   { filter: drop-shadow(0 0 14px #fff2a6); }
+}
+
+/* ── COLORES DE LOS DÍAS (1‑23) ── */
+.gift-tile[data-day="1"] .gift-number-label { color: #ff6b6b; }
+.gift-tile[data-day="2"] .gift-number-label { color: #ff8c42; }
+.gift-tile[data-day="3"] .gift-number-label { color: #ffae42; }
+.gift-tile[data-day="4"] .gift-number-label { color: #ffd84d; }
+.gift-tile[data-day="5"] .gift-number-label { color: #eaff42; }
+.gift-tile[data-day="6"] .gift-number-label { color: #a4ff42; }
+.gift-tile[data-day="7"] .gift-number-label { color: #42ff94; }
+.gift-tile[data-day="8"] .gift-number-label { color: #42ffd0; }
+.gift-tile[data-day="9"] .gift-number-label { color: #42e4ff; }
+.gift-tile[data-day="10"] .gift-number-label { color: #4285ff; }
+.gift-tile[data-day="11"] .gift-number-label { color: #7242ff; }
+.gift-tile[data-day="12"] .gift-number-label { color: #c842ff; }
+.gift-tile[data-day="13"] .gift-number-label { color: #ff42d4; }
+.gift-tile[data-day="14"] .gift-number-label { color: #ff428b; }
+.gift-tile[data-day="15"] .gift-number-label { color: #ff4242; }
+.gift-tile[data-day="16"] .gift-number-label { color: #ff8a42; }
+.gift-tile[data-day="17"] .gift-number-label { color: #ffbf42; }
+.gift-tile[data-day="18"] .gift-number-label { color: #ffee42; }
+.gift-tile[data-day="19"] .gift-number-label { color: #c9ff42; }
+.gift-tile[data-day="20"] .gift-number-label { color: #8aff42; }
+.gift-tile[data-day="21"] .gift-number-label { color: #42ff42; }
+.gift-tile[data-day="22"] .gift-number-label { color: #42ff8a; }
+.gift-tile[data-day="23"] .gift-number-label { color: #42ffd5; }
+
+/* Día 1: brillo extra */
+.gift-tile[data-day="1"] {
+  animation: dayOneGlow 2.5s ease-in-out infinite alternate;
+}
+@keyframes dayOneGlow {
+  from { filter: drop-shadow(0 0 6px #ff6b6b); }
+  to   { filter: drop-shadow(0 0 16px #ff6b6b); }
+}
+
+/* Día 24 – clásico rojo */
+.gift-tile[data-day="24"] .gift-number-label { color: #b1121f; }
+.gift-tile[data-day="24"] {
+  animation: classicGlow 2s ease-in-out infinite alternate;
+}
+@keyframes classicGlow {
+  from { filter: drop-shadow(0 0 4px #b1121f); }
+  to   { filter: drop-shadow(0 0 12px #b1121f); }
+}
+
+/* Día 25 – brillo máximo */
+.bonus-25-btn.is-unlocked {
+  animation: maxGlow 2s ease-in-out infinite alternate;
+}
+@keyframes maxGlow {
+  from { filter: drop-shadow(0 0 8px #b1121f) drop-shadow(0 0 6px #ffd970); }
+  to   { filter: drop-shadow(0 0 20px #b1121f) drop-shadow(0 0 14px #ffd970); }
+}
+
 .secondary-toggle {
   display: inline-flex;
   align-items: center;
