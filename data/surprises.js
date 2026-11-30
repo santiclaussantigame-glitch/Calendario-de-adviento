@@ -19,7 +19,8 @@ window.ADVENT_SURPRISES = {
     "paragraphs": [
       "Hoy empieza 1 diciembre y te preparé esto pensando en ti.",
       "Durante los próximos 24 días encontrarás aquí en cada regalito un detallito distinto y en cada regalito habrá algo con lo que podrás interactuar, leer y distraerte un poquis y hare que te deje pensando mucho tiempo mas de lo normal o tratare siquiera psss.",
-      "Solo tienes que volver cada día para descubrir lo que prepare para ti. Ojalá cada sorpresa te saque una sonrisa enorme. ♡"
+      "Desde que nos empezamos a conocer(aunque no te haya dado bola(si lo se soy dificil) ) sentí mucho más de lo que pude sentir antes en toda mi vida, tienes una vibra unica que me enamoro y me enamora más cada dia💗",
+      "Cada dia si gustas leer un poquis solo tienes que volver para descubrir lo que prepare para ti. Ojalá cada sorpresa te saque una sonrisa enorme. ♡"
     ],
     "closing": "Con todo mi amor, siempre tuyo, tu santi.",
     "secondaryHtml": "<button class=\"game-btn\">Juego Día 1</button>"
