@@ -8,6 +8,7 @@
 
   const STORAGE_KEYS = {
     opened: 'arii_advent_opened_v1',
+    favorites: 'arii_advent_favorites_v1',
     answers: 'arii_advent_answers_v1',
     wish: 'arii_advent_wish_v1',
     pledge: 'arii_advent_pledge_v1',
@@ -45,6 +46,23 @@
     const set = new Set(getOpenedDays());
     set.add(day);
     writeStorage(STORAGE_KEYS.opened, Array.from(set).sort((a, b) => a - b));
+  }
+
+  function getFavoriteDays() {
+    const arr = readStorage(STORAGE_KEYS.favorites, []);
+    return Array.isArray(arr) ? arr.filter((n) => Number.isInteger(n)) : [];
+  }
+
+  function toggleFavoriteDay(day) {
+    const set = new Set(getFavoriteDays());
+    const willFavorite = !set.has(day);
+    if (willFavorite) {
+      set.add(day);
+    } else {
+      set.delete(day);
+    }
+    writeStorage(STORAGE_KEYS.favorites, Array.from(set).sort((a, b) => a - b));
+    return willFavorite;
   }
 
   /* ------------------------------------------------------------------------
@@ -536,7 +554,7 @@
   function renderCalendarGrid() {
     const grid = document.getElementById('giftsGrid');
     const progressText = document.getElementById('progressText');
-    const openedSet = new Set(getOpenedDays());
+    const favoriteSet = new Set(getFavoriteDays());
     let unlockedOpenedCount = 0;
 
     grid.innerHTML = '';
@@ -544,39 +562,85 @@
       const state = getDayState(day);
       if (state.opened && day <= 24) unlockedOpenedCount += 1;
 
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'gift-tile';
-      btn.setAttribute('role', 'listitem');
-      btn.dataset.day = String(day);
+      const tile = document.createElement('div');
+      tile.className = 'gift-tile';
+      tile.setAttribute('role', 'listitem');
+      tile.dataset.day = String(day);
 
-      if (day === 24) btn.classList.add('is-day-24');
+      if (day === 24) tile.classList.add('is-day-24');
+      let openAriaLabel = '';
       if (!state.unlocked) {
-        btn.classList.add('is-locked');
-        btn.setAttribute('aria-label', `Regalo del día ${day} de diciembre, bloqueado hasta su fecha`);
+        tile.classList.add('is-locked');
+        openAriaLabel = `Regalo del día ${day} de diciembre, bloqueado hasta su fecha`;
       } else if (state.opened) {
-        btn.classList.add('is-opened');
-        btn.setAttribute('aria-label', `Regalo del día ${day}, ya abierto. Toca para volver a verlo`);
+        tile.classList.add('is-opened');
+        openAriaLabel = `Regalo del día ${day}, ya leído. Toca para volver a verlo`;
       } else if (state.isToday) {
-        btn.classList.add('is-available-today');
-        btn.setAttribute('aria-label', `Regalo del día ${day}, disponible hoy para abrir`);
+        tile.classList.add('is-available-today');
+        openAriaLabel = `Regalo del día ${day}, disponible hoy para abrir`;
       } else {
-        btn.classList.add('is-past-available');
-        btn.setAttribute('aria-label', `Regalo del día ${day}, disponible para abrir`);
+        tile.classList.add('is-past-available');
+        openAriaLabel = `Regalo del día ${day}, disponible para abrir`;
       }
 
-      const chipContent = !state.unlocked ? '🔒' : state.opened ? '✓' : '★';
-      btn.innerHTML = `
-        ${buildGiftSvg(day, state.unlocked)}
-        <span class="gift-status-chip" aria-hidden="true">${chipContent}</span>
-      `;
+      const openBtn = document.createElement('button');
+      openBtn.type = 'button';
+      openBtn.className = 'gift-open-btn';
+      openBtn.setAttribute('aria-label', openAriaLabel);
+      openBtn.innerHTML = buildGiftSvg(day, state.unlocked);
+      openBtn.addEventListener('click', () => handleGiftClick(day, tile));
+      tile.appendChild(openBtn);
 
-      btn.addEventListener('click', () => handleGiftClick(day, btn));
-      grid.appendChild(btn);
+      if (!state.unlocked) {
+        const lockChip = document.createElement('span');
+        lockChip.className = 'gift-status-chip is-lock-chip';
+        lockChip.setAttribute('aria-hidden', 'true');
+        lockChip.textContent = '🔒';
+        tile.appendChild(lockChip);
+      } else {
+        const isFav = favoriteSet.has(day);
+        const favBtn = document.createElement('button');
+        favBtn.type = 'button';
+        favBtn.className = `gift-fav-btn${isFav ? ' is-favorited' : ''}`;
+        favBtn.textContent = '★';
+        favBtn.setAttribute('aria-pressed', isFav ? 'true' : 'false');
+        favBtn.setAttribute(
+          'aria-label',
+          isFav ? `Quitar regalo ${day} de favoritos` : `Marcar regalo ${day} como favorito`
+        );
+        favBtn.title = isFav ? 'Favorito ★ (toca para quitar)' : 'Marcar como regalo favorito';
+        favBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const nowFav = toggleFavoriteDay(day);
+          favBtn.classList.toggle('is-favorited', nowFav);
+          favBtn.classList.remove('fav-pop');
+          void favBtn.offsetWidth;
+          if (nowFav) favBtn.classList.add('fav-pop');
+          favBtn.setAttribute('aria-pressed', nowFav ? 'true' : 'false');
+          favBtn.setAttribute(
+            'aria-label',
+            nowFav ? `Quitar regalo ${day} de favoritos` : `Marcar regalo ${day} como favorito`
+          );
+          favBtn.title = nowFav ? 'Favorito ★ (toca para quitar)' : 'Marcar como regalo favorito';
+          updateProgressSummary(unlockedOpenedCount);
+        });
+        tile.appendChild(favBtn);
+      }
+
+      grid.appendChild(tile);
     }
 
-    progressText.textContent = `${unlockedOpenedCount} de 24 sorpresas descubiertas ♡`;
+    updateProgressSummary(unlockedOpenedCount);
     renderBonus25();
+  }
+
+  function updateProgressSummary(unlockedOpenedCount) {
+    const progressText = document.getElementById('progressText');
+    if (!progressText) return;
+    const favCount = getFavoriteDays().filter((d) => d >= 1 && d <= 24).length;
+    progressText.textContent = favCount > 0
+      ? `${unlockedOpenedCount} de 24 descubiertas ♡ · ★ ${favCount} ${favCount === 1 ? 'favorito' : 'favoritos'}`
+      : `${unlockedOpenedCount} de 24 sorpresas descubiertas ♡`;
   }
 
   function renderBonus25() {
