@@ -47,7 +47,7 @@
       </div>
 
       <!-- Distant Snowy Pine Silhouettes -->
-      <svg class="distant-arboles" viewBox="0 0 1600 420" preserveAspectRatio="none">
+      <svg class="distant-arboles" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice">
         <defs>
           <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stop-color="#0b1a22"/>
@@ -59,21 +59,33 @@
           </linearGradient>
         </defs>
         <path d="M0,260 Q280,190 560,245 T1120,235 T1600,255 L1600,420 L0,420 Z" fill="url(#hillFar)"/>
-        <!-- Distant Pines Left-Center & Right-Center -->
+        <!-- Distant Pines (Left, Center-Left, Center-Right, Right) with natural proportions -->
         <g fill="#0c231c" opacity="0.9">
-          <polygon points="315,240 340,145 365,240"/>
-          <polygon points="322,200 340,125 358,200"/>
-          <polygon points="370,250 390,175 410,250"/>
-          <polygon points="1180,255 1205,155 1230,255"/>
-          <polygon points="1186,210 1205,135 1224,210"/>
-          <polygon points="1245,260 1265,180 1285,260"/>
-          <polygon points="1290,265 1312,175 1334,265"/>
+          <!-- Left cluster -->
+          <polygon points="295,245 340,168 385,245"/>
+          <polygon points="306,206 340,138 374,206"/>
+          <polygon points="362,252 396,188 430,252"/>
+          <!-- Center-left cluster (visible on mobile & desktop) -->
+          <polygon points="602,254 640,185 678,254"/>
+          <polygon points="612,218 640,158 668,218"/>
+          <polygon points="668,258 698,200 728,258"/>
+          <!-- Center-right cluster (visible on mobile & desktop) -->
+          <polygon points="884,256 918,192 952,256"/>
+          <polygon points="932,252 972,178 1012,252"/>
+          <polygon points="942,214 972,150 1002,214"/>
+          <!-- Right cluster -->
+          <polygon points="1162,256 1205,172 1248,256"/>
+          <polygon points="1174,214 1205,144 1236,214"/>
+          <polygon points="1238,262 1272,194 1306,262"/>
+          <polygon points="1286,266 1322,190 1358,266"/>
         </g>
         <!-- Snow caps on distant pines -->
         <g fill="#dbe9f4" opacity="0.38">
-          <polygon points="340,125 331,150 349,150"/>
-          <polygon points="1205,135 1196,162 1214,162"/>
-          <polygon points="1312,175 1304,196 1320,196"/>
+          <polygon points="340,138 326,164 354,164"/>
+          <polygon points="640,158 628,182 652,182"/>
+          <polygon points="972,150 959,176 985,176"/>
+          <polygon points="1205,144 1192,170 1218,170"/>
+          <polygon points="1322,190 1310,212 1334,212"/>
         </g>
         <path d="M0,335 Q400,285 800,320 T1600,325 L1600,420 L0,420 Z" fill="url(#hillMid)"/>
       </svg>
@@ -464,10 +476,20 @@
               <line x1="135" y1="285" x2="320" y2="285"/><line x1="135" y1="315" x2="320" y2="315"/>
               <line x1="135" y1="345" x2="320" y2="345"/><line x1="135" y1="375" x2="320" y2="375"/>
             </g>
-            <!-- Upper Glowing Window -->
-            <rect x="218" y="5" width="90" height="82" rx="4" fill="url(#windowWarm)" stroke="#4c2d1b" stroke-width="6"/>
-            <line x1="263" y1="5" x2="263" y2="87" stroke="#4c2d1b" stroke-width="4"/>
-            <line x1="218" y1="46" x2="308" y2="46" stroke="#4c2d1b" stroke-width="4"/>
+            <!-- Cabin Second Floor / Attic Wall + Sloped Snowy Roof -->
+            <polygon points="178,150 202,38 320,38 320,150" fill="url(#cabinWall)"/>
+            <g stroke="#24130a" stroke-width="2" opacity="0.6">
+              <line x1="194" y1="68" x2="320" y2="68"/>
+              <line x1="188" y1="98" x2="320" y2="98"/>
+              <line x1="182" y1="128" x2="320" y2="128"/>
+            </g>
+            <!-- Upper Cabin Roof & Snow Cap -->
+            <polygon points="172,46 270,4 326,22 326,46" fill="#4f301e"/>
+            <path d="M170,44 L270,2 L326,20 L326,31 Q288,18 268,14 Q218,34 172,53 Z" fill="#eef4fa"/>
+            <!-- Upper Glowing Window (anchored cleanly inside cabin second floor) -->
+            <rect x="224" y="56" width="76" height="68" rx="4" fill="url(#windowWarm)" stroke="#4c2d1b" stroke-width="5"/>
+            <line x1="262" y1="56" x2="262" y2="124" stroke="#4c2d1b" stroke-width="3.5"/>
+            <line x1="224" y1="90" x2="300" y2="90" stroke="#4c2d1b" stroke-width="3.5"/>
             <!-- Sloped Snowy Roof Overhang -->
             <polygon points="105,120 325,180 325,212 95,148" fill="#4f301e"/>
             <path d="M98,118 L325,178 L325,196 Q255,180 205,165 Q148,148 95,134 Z" fill="#eef4fa"/>

@@ -1815,6 +1815,10 @@ dialog.festive-dialog::backdrop {
     display: none;
   }
 
+  .distant-arboles {
+    height: 290px;
+  }
+
   .moon-wrap {
     right: 8%;
     top: 16px;
@@ -1894,11 +1898,11 @@ dialog.festive-dialog::backdrop {
 
   .cabin-and-tree {
     position: absolute;
-    right: -30px;
+    right: -18px;
     top: auto;
     bottom: 4px;
     width: 165px;
-    opacity: 0.92;
+    opacity: 0.94;
   }
 
   .signpost-left {
