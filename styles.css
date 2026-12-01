@@ -1,12 +1,12 @@
 /* ==========================================================================
-   BOSQUE NAVIDEÑO ROMÁNTICO PARA ARII
+   ÁRBOL DE NAVIDAD ROMÁNTICO PARA ARII
    Recreación fiel de la escena de referencia:
-   Verde bosque oscuro · Rojo navideño · Dorado cálido · Madera · Nieve
+   Verde pino oscuro · Rojo navideño · Dorado cálido · Madera · Nieve
    ========================================================================== */
 
 :root {
-  --forest-night: #061215;
-  --forest-deep: #0b2419;
+  --pino-night: #061215;
+  --pino-deep: #0b2419;
   --pine-mid: #143b24;
   --crimson: #a81822;
   --crimson-deep: #6b0d14;
@@ -100,8 +100,8 @@ body {
   outline-offset: 3px;
 }
 
-/* Escenario Principal del Bosque */
-.forest-scene {
+/* Escenario Principal del Arbol de Navidad */
+.arbol-navidad-scene {
   position: relative;
   min-height: 100dvh;
   width: 100%;
@@ -183,7 +183,7 @@ body {
 .crater.c2 { width: 12px; height: 12px; top: 54%; left: 58%; }
 .crater.c3 { width: 9px; height: 9px; top: 36%; left: 66%; }
 
-.distant-forest {
+.distant-arboles {
   position: absolute;
   left: 0;
   right: 0;
@@ -1344,45 +1344,6 @@ dialog.festive-dialog::backdrop {
   margin-bottom: 10px;
 }
 
-/* Cupón Navideño */
-.coupon-ticket {
-  position: relative;
-  padding: 20px 22px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, #fff4df 0%, #f1d4a4 100%);
-  color: #3a1a0e;
-  border: 2.5px dashed #9d232b;
-  text-align: center;
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
-}
-
-.coupon-kicker {
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  color: #9b1a23;
-  text-transform: uppercase;
-}
-
-.coupon-heading {
-  margin: 6px 0 8px;
-  font-family: var(--font-serif);
-  font-size: 1.55rem;
-  font-weight: 700;
-}
-
-.coupon-code-box {
-  display: inline-block;
-  margin: 10px 0;
-  padding: 6px 14px;
-  border-radius: 8px;
-  background: rgba(155, 26, 35, 0.12);
-  border: 1px solid rgba(155, 26, 35, 0.35);
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  color: #7c1118;
-}
-
 /* Reproductor Musical / Audio / Video */
 .music-player-card,
 .video-frame-card,
@@ -1680,7 +1641,7 @@ dialog.festive-dialog::backdrop {
 }
 
 /* ==========================================================================
-   DISEÑO RESPONSIVE (TABLET Y MÓVIL SIN PERDER EL BOSQUE NI PERSONAJES)
+   DISEÑO RESPONSIVE (TABLET Y MÓVIL SIN PERDER EL ÁRBOL DE NAVIDAD NI PERSONAJES)
    ========================================================================== */
 @media (max-width: 1180px) {
   .countdown-card {
@@ -1842,111 +1803,421 @@ dialog.festive-dialog::backdrop {
 
 /* Estado pausado por botón accesible del usuario */
 
-/* ── ESTRELLA DE NAVIDAD EN EL ÁRBOL (big-tree-left) ── */
-.big-tree-left::after {
-  content: "";
-  position: absolute;
-  top: -28px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 0;
-  height: 0;
-  border-left: 20px solid transparent;
-  border-right: 20px solid transparent;
-  border-bottom: 30px solid #ffd970; /* dorado */
-  filter: drop-shadow(0 0 8px #ffe08a);
-  animation: starGlow 2s ease-in-out infinite alternate;
-}
-@keyframes starGlow {
-  from { filter: drop-shadow(0 0 2px #ffd970); }
-  to   { filter: drop-shadow(0 0 14px #fff2a6); }
+/* ==========================================================================
+   ESTRELLA DE NAVIDAD EN LA CIMA DEL ÁRBOL (.tree-top-star)
+   - Antes del 1 dic: brillo suave cálido visible en el árbol
+   - Día 1 dic: 1 color sólido especial (#ff5c7a)
+   - Días 2–23 dic: colores variados con brillo creciente día a día
+   - Día 24 dic: dorado clásico tradicional muy brillante
+   - Día 25 dic: dorado clásico tradicional en su punto MÁXIMO de brillantez
+   ========================================================================== */
+.tree-top-star {
+  color: var(--star-color, #ffe394);
+  transform-box: fill-box;
+  transform-origin: center;
+  filter: drop-shadow(0 0 var(--star-glow, 12px) var(--star-color, #ffe394));
+  transition: color 0.5s ease, filter 0.5s ease;
 }
 
-/* ── COLORES DE LOS DÍAS (1‑23) ── */
-.gift-tile[data-day="1"] .gift-number-label { color: #ff6b6b; }
-.gift-tile[data-day="2"] .gift-number-label { color: #ff8c42; }
-.gift-tile[data-day="3"] .gift-number-label { color: #ffae42; }
-.gift-tile[data-day="4"] .gift-number-label { color: #ffd84d; }
-.gift-tile[data-day="5"] .gift-number-label { color: #eaff42; }
-.gift-tile[data-day="6"] .gift-number-label { color: #a4ff42; }
-.gift-tile[data-day="7"] .gift-number-label { color: #42ff94; }
-.gift-tile[data-day="8"] .gift-number-label { color: #42ffd0; }
-.gift-tile[data-day="9"] .gift-number-label { color: #42e4ff; }
-.gift-tile[data-day="10"] .gift-number-label { color: #4285ff; }
-.gift-tile[data-day="11"] .gift-number-label { color: #7242ff; }
-.gift-tile[data-day="12"] .gift-number-label { color: #c842ff; }
-.gift-tile[data-day="13"] .gift-number-label { color: #ff42d4; }
-.gift-tile[data-day="14"] .gift-number-label { color: #ff428b; }
-.gift-tile[data-day="15"] .gift-number-label { color: #ff4242; }
-.gift-tile[data-day="16"] .gift-number-label { color: #ff8a42; }
-.gift-tile[data-day="17"] .gift-number-label { color: #ffbf42; }
-.gift-tile[data-day="18"] .gift-number-label { color: #ffee42; }
-.gift-tile[data-day="19"] .gift-number-label { color: #c9ff42; }
-.gift-tile[data-day="20"] .gift-number-label { color: #8aff42; }
-.gift-tile[data-day="21"] .gift-number-label { color: #42ff42; }
-.gift-tile[data-day="22"] .gift-number-label { color: #42ff8a; }
-.gift-tile[data-day="23"] .gift-number-label { color: #42ffd5; }
-
-/* Día 1: brillo extra */
-.gift-tile[data-day="1"] {
-  animation: dayOneGlow 2.5s ease-in-out infinite alternate;
-}
-@keyframes dayOneGlow {
-  from { filter: drop-shadow(0 0 6px #ff6b6b); }
-  to   { filter: drop-shadow(0 0 16px #ff6b6b); }
+.tree-top-star .star-halo-outer {
+  opacity: var(--star-halo-outer, 0.2);
 }
 
-/* Día 24 – clásico rojo */
-.gift-tile[data-day="24"] .gift-number-label { color: #b1121f; }
-.gift-tile[data-day="24"] {
-  animation: classicGlow 2s ease-in-out infinite alternate;
-}
-@keyframes classicGlow {
-  from { filter: drop-shadow(0 0 4px #b1121f); }
-  to   { filter: drop-shadow(0 0 12px #b1121f); }
+.tree-top-star .star-halo-inner {
+  opacity: var(--star-halo-inner, 0.42);
 }
 
-/* Día 25 – brillo máximo */
-.bonus-25-btn.is-unlocked {
-  animation: maxGlow 2s ease-in-out infinite alternate;
+.tree-top-star .star-rays {
+  opacity: var(--star-rays-opacity, 0.55);
 }
-@keyframes maxGlow {
-  from { filter: drop-shadow(0 0 8px #b1121f) drop-shadow(0 0 6px #ffd970); }
-  to   { filter: drop-shadow(0 0 20px #b1121f) drop-shadow(0 0 14px #ffd970); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .tree-top-star[data-star-phase="preview"] {
+    animation: treeStarPulse 3s ease-in-out infinite alternate;
+  }
+
+  .tree-top-star[data-star-phase="day1"] {
+    animation: treeStarPulse 2.4s ease-in-out infinite alternate;
+  }
+
+  .tree-top-star[data-star-phase="varied"] {
+    animation: treeStarVaried 9s ease-in-out infinite alternate;
+  }
+
+  .tree-top-star[data-star-phase="classic-24"] {
+    animation: treeStarClassic 2s ease-in-out infinite alternate;
+  }
+
+  .tree-top-star[data-star-phase="classic-25"] {
+    animation: treeStarMax25 1.4s ease-in-out infinite alternate;
+  }
+
+  .tree-top-star[data-star-phase="classic-25"] .star-rays {
+    animation: starRaysSpin 18s linear infinite;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+}
+
+@keyframes treeStarPulse {
+  0% { filter: drop-shadow(0 0 8px var(--star-color, #ffe394)); }
+  100% { filter: drop-shadow(0 0 18px var(--star-color, #ffe394)); }
+}
+
+@keyframes treeStarVaried {
+  0%   { color: #ff5c7a; filter: drop-shadow(0 0 var(--star-glow, 14px) #ff5c7a); }
+  20%  { color: #ffb347; filter: drop-shadow(0 0 var(--star-glow, 16px) #ffb347); }
+  40%  { color: #5ce1e6; filter: drop-shadow(0 0 var(--star-glow, 16px) #5ce1e6); }
+  60%  { color: #a78bfa; filter: drop-shadow(0 0 var(--star-glow, 17px) #a78bfa); }
+  80%  { color: #6ee7b7; filter: drop-shadow(0 0 var(--star-glow, 18px) #6ee7b7); }
+  100% { color: #ff7eb6; filter: drop-shadow(0 0 var(--star-glow, 20px) #ff7eb6); }
+}
+
+@keyframes treeStarClassic {
+  0%   { filter: drop-shadow(0 0 16px #ffd447) drop-shadow(0 0 28px rgba(255, 215, 0, 0.7)); }
+  100% { filter: drop-shadow(0 0 26px #ffe680) drop-shadow(0 0 44px rgba(255, 224, 102, 0.92)); }
+}
+
+@keyframes treeStarMax25 {
+  0% {
+    filter: drop-shadow(0 0 22px #ffe066) drop-shadow(0 0 42px #ffd700) drop-shadow(0 0 65px rgba(255, 240, 170, 0.85));
+  }
+  100% {
+    filter: drop-shadow(0 0 34px #fff7c2) drop-shadow(0 0 62px #ffd700) drop-shadow(0 0 90px rgba(255, 245, 190, 1));
+  }
+}
+
+@keyframes starRaysSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* ==========================================================================
+   TOGGLE CARTA / JUEGO Y ESTILOS DE LOS 8 MINI-JUEGOS NAVIDEÑOS
+   ========================================================================== */
+.surprise-mode-bar {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
 }
 
 .secondary-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  margin: 14px auto 4px;
-  padding: 8px 18px;
+  gap: 8px;
+  padding: 9px 20px;
   border-radius: 999px;
-  border: 1.5px solid var(--gold-rich);
-  background: rgba(168, 24, 34, 0.9);
-  color: #fff5e4;
+  border: 1.5px solid #ffd87d;
+  background: linear-gradient(135deg, #b81e28, #7e1017);
+  color: #fff6e5;
   font-family: var(--font-ui);
-  font-size: 1.15rem;
+  font-size: 0.95rem;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
-  transition: transform 0.18s ease, background-color 0.2s ease;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: transform 0.18s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 
 .secondary-toggle:hover {
-  background: var(--crimson);
-  transform: scale(1.04);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(255, 216, 125, 0.25);
 }
 
 .secondary-content {
   margin-top: 12px;
-  padding: 14px;
-  border: 1.5px solid rgba(217, 155, 56, 0.5);
-  border-radius: 12px;
-  background: rgba(255, 250, 240, 0.85);
-  color: var(--wood-dark);
+  padding: 16px;
+  border: 1.5px solid rgba(255, 216, 125, 0.42);
+  border-radius: 16px;
+  background: rgba(11, 27, 19, 0.86);
+  color: #fff5e4;
   text-align: center;
+}
+
+.game-header {
+  margin-bottom: 10px;
+}
+
+.game-title {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  color: #ffe6aa;
+}
+
+.game-subtitle {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #e9d9ba;
+}
+
+.game-hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: rgba(255, 216, 125, 0.1);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #ffe6aa;
+}
+
+.game-mini-btn {
+  appearance: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 216, 125, 0.45);
+  background: rgba(168, 24, 34, 0.85);
+  color: #fff5e4;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.game-mini-btn:hover {
+  background: var(--crimson);
+  transform: scale(1.04);
+}
+
+.game-mini-btn.is-active {
+  background: #d99b38;
+  color: #241008;
+  border-color: #ffe9aa;
+}
+
+/* 1. Rompecabezas 3x3 */
+.puzzle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  width: min(264px, 100%);
+  margin: 10px auto;
+}
+
+.puzzle-tile {
+  aspect-ratio: 1;
+  border-radius: 10px;
+  border: 1.5px solid rgba(255, 216, 125, 0.45);
+  background: linear-gradient(135deg, #9d1a22, #5e0d12);
+  color: #fff4d6;
+  font-family: var(--font-ui);
+  font-size: 1.35rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+  transition: transform 0.12s ease;
+}
+
+.puzzle-tile small {
+  font-size: 0.68rem;
+  opacity: 0.78;
+}
+
+.puzzle-tile.is-empty {
+  background: rgba(255, 255, 255, 0.05);
+  border-style: dashed;
+  cursor: default;
+}
+
+/* 2. Caza del tesoro SVG */
+.treasure-stage {
+  position: relative;
+  width: min(360px, 100%);
+  margin: 10px auto;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 216, 125, 0.45);
+  background: radial-gradient(circle at 50% 25%, #163b28, #071610);
+}
+
+.treasure-item-btn {
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.25s ease;
+}
+
+.treasure-item-btn:hover {
+  filter: drop-shadow(0 0 6px #ffe690);
+}
+
+.treasure-item-btn.is-found {
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+/* 3. Trivia */
+.trivia-options {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.trivia-opt-btn {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 216, 125, 0.35);
+  background: rgba(25, 56, 38, 0.7);
+  color: #fff2d4;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trivia-opt-btn.is-correct {
+  background: rgba(34, 120, 66, 0.75);
+  border-color: #7bf1a8;
+}
+
+.trivia-opt-btn.is-wrong {
+  background: rgba(168, 24, 34, 0.7);
+  border-color: #ff8a8a;
+}
+
+/* 4. Dibujo con pincel de nieve */
+.snow-draw-canvas {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: 210px;
+  margin: 8px auto;
+  border-radius: 14px;
+  border: 1.5px solid rgba(255, 216, 125, 0.45);
+  background: linear-gradient(180deg, #0b1c26 0%, #091d14 100%);
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.snow-brush-bar {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+/* 5. Laberinto de luces */
+.maze-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+  width: min(260px, 100%);
+  margin: 10px auto;
+  padding: 6px;
+  border-radius: 12px;
+  background: rgba(7, 20, 14, 0.9);
+  border: 1.5px solid rgba(255, 216, 125, 0.4);
+}
+
+.maze-cell {
+  aspect-ratio: 1;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.maze-cell.is-wall {
+  background: #143f26;
+  border: 1px solid rgba(255, 216, 125, 0.12);
+}
+
+.maze-cell.is-player {
+  background: rgba(168, 24, 34, 0.65);
+}
+
+.maze-cell.is-goal {
+  background: rgba(255, 215, 0, 0.25);
+}
+
+.maze-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 5px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.maze-dpad-btn {
+  height: 38px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 216, 125, 0.45);
+  background: rgba(25, 56, 38, 0.85);
+  color: #ffeab8;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+/* 6. Agitar el árbol */
+.shake-tree-box {
+  position: relative;
+  width: min(230px, 100%);
+  margin: 8px auto;
+  padding: 10px;
+  border-radius: 14px;
+  background: radial-gradient(circle at 50% 35%, #163b28, #071610);
+  border: 1.5px solid rgba(255, 216, 125, 0.4);
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.shake-tree-svg {
+  width: 150px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.12s ease;
+}
+
+.shake-tree-svg.is-shaking {
+  transform: rotate(6deg) scale(1.03);
+}
+
+/* 7. Cita / Completa la frase */
+.quote-sentence {
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(255, 250, 240, 0.08);
+  border: 1px solid rgba(255, 216, 125, 0.3);
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  line-height: 1.65;
+  color: #fff3da;
+  margin: 10px 0;
+}
+
+.quote-blank {
+  display: inline-block;
+  min-width: 78px;
+  padding: 1px 10px;
+  margin: 0 3px;
+  border-bottom: 2px dashed #ffd87d;
+  border-radius: 6px;
+  background: rgba(255, 216, 125, 0.14);
+  color: #ffd87d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.quote-word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
 }
 
 /* Estado pausado por botón accesible del usuario */

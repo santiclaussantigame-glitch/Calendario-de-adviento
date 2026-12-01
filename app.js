@@ -8,7 +8,6 @@
 
   const STORAGE_KEYS = {
     opened: 'arii_advent_opened_v1',
-    coupons: 'arii_advent_coupons_v1',
     answers: 'arii_advent_answers_v1',
     wish: 'arii_advent_wish_v1',
     pledge: 'arii_advent_pledge_v1',
@@ -156,6 +155,98 @@
     }
     const daysLeft = Math.round((utcXmas - utcToday) / 86400000);
     return { daysLeft, isChristmasEve: now.month === 12 && now.day === 24, isChristmasDay: now.month === 12 && now.day === 25 };
+  }
+
+  /* ------------------------------------------------------------------------
+     2B. ESTRELLA DEL ÁRBOL DE NAVIDAD (COLOR Y BRILLO SEGÚN FECHA DE PERÚ)
+     - Antes del 1 dic: brillo cálido suave visible en la cima del árbol
+     - 1 dic: 1 color sólido especial (#ff5c7a)
+     - 2..23 dic: colores variados con brillo creciente día a día
+     - 24 dic: dorado clásico navideño brillante
+     - 25 dic: dorado clásico en su punto máximo de brillantez
+     ------------------------------------------------------------------------ */
+  const VARIED_STAR_COLORS = [
+    '#ff5c7a', '#ff8c42', '#ffd166', '#6ee7b7', '#5ce1e6',
+    '#7c9cff', '#b784ff', '#ff7eb6', '#ff6b6b', '#fca311',
+    '#4cc9f0', '#80ed99', '#f72585', '#ffbe0b', '#3a86ff',
+    '#fb5607', '#ff99c8', '#72efdd', '#c77dff', '#ff758f',
+    '#90be6d', '#48cae4', '#ff9f1c'
+  ];
+
+  function updateTreeStar(overrideDay = null) {
+    const starEl = document.getElementById('treeTopStar');
+    if (!starEl) return;
+
+    const now = getPeruNowParts();
+    const targetYear = getTargetYear(now.year);
+
+    let effectiveDay = overrideDay;
+    if (effectiveDay === null) {
+      if (now.year > targetYear || (now.year === targetYear && now.month > 12)) {
+        effectiveDay = 25;
+      } else if (now.year < targetYear || now.month < 12) {
+        effectiveDay = 0; // Antes del 1 de diciembre: vista previa suave visible
+      } else {
+        effectiveDay = now.day;
+      }
+    }
+
+    if (effectiveDay <= 0) {
+      starEl.dataset.starPhase = 'preview';
+      starEl.style.setProperty('--star-color', '#ffe699');
+      starEl.style.setProperty('--star-glow', '10px');
+      starEl.style.setProperty('--star-halo-outer', '0.16');
+      starEl.style.setProperty('--star-halo-inner', '0.35');
+      starEl.style.setProperty('--star-rays-opacity', '0.45');
+      starEl.setAttribute('transform', 'translate(135, 22) scale(0.95)');
+      return;
+    }
+
+    if (effectiveDay === 1) {
+      starEl.dataset.starPhase = 'day1';
+      starEl.style.setProperty('--star-color', '#ff5c7a');
+      starEl.style.setProperty('--star-glow', '12px');
+      starEl.style.setProperty('--star-halo-outer', '0.20');
+      starEl.style.setProperty('--star-halo-inner', '0.42');
+      starEl.style.setProperty('--star-rays-opacity', '0.55');
+      starEl.setAttribute('transform', 'translate(135, 22) scale(1)');
+      return;
+    }
+
+    if (effectiveDay >= 2 && effectiveDay <= 23) {
+      const progress = (effectiveDay - 1) / 23;
+      const color = VARIED_STAR_COLORS[(effectiveDay - 1) % VARIED_STAR_COLORS.length];
+      const glowPx = Math.round(13 + progress * 11);
+      const scale = (1 + progress * 0.1).toFixed(3);
+      starEl.dataset.starPhase = 'varied';
+      starEl.style.setProperty('--star-color', color);
+      starEl.style.setProperty('--star-glow', `${glowPx}px`);
+      starEl.style.setProperty('--star-halo-outer', (0.22 + progress * 0.14).toFixed(2));
+      starEl.style.setProperty('--star-halo-inner', (0.45 + progress * 0.18).toFixed(2));
+      starEl.style.setProperty('--star-rays-opacity', (0.58 + progress * 0.24).toFixed(2));
+      starEl.setAttribute('transform', `translate(135, 22) scale(${scale})`);
+      return;
+    }
+
+    if (effectiveDay === 24) {
+      starEl.dataset.starPhase = 'classic-24';
+      starEl.style.setProperty('--star-color', '#ffd700');
+      starEl.style.setProperty('--star-glow', '24px');
+      starEl.style.setProperty('--star-halo-outer', '0.38');
+      starEl.style.setProperty('--star-halo-inner', '0.68');
+      starEl.style.setProperty('--star-rays-opacity', '0.88');
+      starEl.setAttribute('transform', 'translate(135, 22) scale(1.12)');
+      return;
+    }
+
+    // Día 25 (y posteriores): color clásico dorado en su punto máximo de brillantez
+    starEl.dataset.starPhase = 'classic-25';
+    starEl.style.setProperty('--star-color', '#ffe45e');
+    starEl.style.setProperty('--star-glow', '34px');
+    starEl.style.setProperty('--star-halo-outer', '0.55');
+    starEl.style.setProperty('--star-halo-inner', '0.88');
+    starEl.style.setProperty('--star-rays-opacity', '1');
+    starEl.setAttribute('transform', 'translate(135, 22) scale(1.22)');
   }
 
   function updateCountdownUI() {
@@ -693,30 +784,58 @@
     titleEl.textContent = surprise.title;
     bodyEl.innerHTML = '';
 
-    // Render contenido principal
-    renderSurpriseContent(surprise, bodyEl);
+    const hasGame = Boolean(surprise.game && window.ADVENT_GAMES);
 
-    // Solo mostrar toggle si hay contenido secundario real
-    if (surprise.secondaryHtml) {
-      // Contenedor secundario (inicialmente oculto)
+    // Contenedor principal (carta / sorpresa) separado del juego para que abrir el sobre no borre el botón
+    const primaryDiv = document.createElement('div');
+    primaryDiv.className = 'primary-content';
+    bodyEl.appendChild(primaryDiv);
+
+    // Render contenido principal
+    renderSurpriseContent(surprise, primaryDiv);
+
+    // Mini-juego interactivo del día (carta <-> juego)
+    if (hasGame) {
       const secondaryDiv = document.createElement('div');
       secondaryDiv.className = 'secondary-content';
       secondaryDiv.hidden = true;
-      secondaryDiv.innerHTML = surprise.secondaryHtml;
 
-      // Botón de flecha — va DENTRO de bodyEl, al final del contenido primario
+      const modeBar = document.createElement('div');
+      modeBar.className = 'surprise-mode-bar';
+
       const toggleBtn = document.createElement('button');
+      toggleBtn.type = 'button';
       toggleBtn.className = 'secondary-toggle';
-      toggleBtn.setAttribute('aria-label', 'Ver contenido interactivo');
-      toggleBtn.textContent = '→';
+      toggleBtn.setAttribute('aria-label', 'Ir al mini-juego del regalo');
+      toggleBtn.textContent = '🎮 Jugar mini-juego del día →';
+
+      let gameMounted = false;
+      const toggleMode = (showGame) => {
+        secondaryDiv.hidden = !showGame;
+        primaryDiv.hidden = showGame;
+        toggleBtn.textContent = showGame ? '← Volver a la carta / sorpresa' : '🎮 Jugar mini-juego del día →';
+        toggleBtn.setAttribute('aria-label', showGame ? 'Volver a la carta o sorpresa' : 'Ir al mini-juego del regalo');
+        if (showGame && !gameMounted) {
+          gameMounted = true;
+          window.ADVENT_GAMES.mount(secondaryDiv, surprise.day, surprise.game, (fn) => {
+            if (typeof fn === 'function') {
+              const prev = activeCleanupFn;
+              activeCleanupFn = () => {
+                if (typeof prev === 'function') prev();
+                fn();
+              };
+            }
+          });
+        }
+        shell.scrollTop = 0;
+      };
+
       toggleBtn.addEventListener('click', () => {
-        const isHidden = secondaryDiv.hidden;
-        secondaryDiv.hidden = !isHidden;
-        toggleBtn.textContent = isHidden ? '←' : '→';
-        toggleBtn.setAttribute('aria-label', isHidden ? 'Volver a la carta' : 'Ver contenido interactivo');
+        toggleMode(secondaryDiv.hidden);
       });
 
-      bodyEl.appendChild(toggleBtn);
+      modeBar.appendChild(toggleBtn);
+      bodyEl.appendChild(modeBar);
       bodyEl.appendChild(secondaryDiv);
 
       // Gestos táctiles con AbortController para evitar acumulación de listeners
@@ -729,13 +848,13 @@
         if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
       }, { passive: true, signal });
       bodyEl.addEventListener('touchend', (e) => {
+        // No cambiar de vista por deslizar si está dibujando en el canvas de nieve
+        if (e.target && e.target.closest && e.target.closest('canvas')) return;
         const delta = e.changedTouches[0].clientX - touchStartX;
-        if (delta < -50 && secondaryDiv.hidden) {
-          secondaryDiv.hidden = false;
-          toggleBtn.textContent = '←';
-        } else if (delta > 50 && !secondaryDiv.hidden) {
-          secondaryDiv.hidden = true;
-          toggleBtn.textContent = '→';
+        if (delta < -70 && secondaryDiv.hidden) {
+          toggleMode(true);
+        } else if (delta > 70 && !secondaryDiv.hidden) {
+          toggleMode(false);
         }
       }, { passive: true, signal });
     }
@@ -819,31 +938,6 @@
             btn.classList.add('is-revealed');
             btn.textContent = s.lines[idx];
           });
-        });
-        break;
-      }
-
-      case 'cupon': {
-        const redeemedMap = readStorage(STORAGE_KEYS.coupons, {});
-        const isRedeemed = Boolean(redeemedMap[s.day]);
-        container.innerHTML = `
-          <div class="coupon-ticket">
-            <div class="coupon-kicker">${escapeHtml(s.couponTitle)}</div>
-            <h2 class="coupon-heading">${escapeHtml(s.title)}</h2>
-            <p style="margin:6px 0 10px;">${escapeHtml(s.benefit)}</p>
-            <div class="coupon-code-box">${escapeHtml(s.couponCode)}</div>
-            <p style="font-size:0.86rem;opacity:0.85;margin:6px 0 14px;">${escapeHtml(s.validNote)}</p>
-            <button type="button" class="festive-btn primary-btn" id="redeemCouponBtn">
-              ${isRedeemed ? '✓ Cupón guardado / canjeado ♡' : 'Guardar y marcar para canjear ♡'}
-            </button>
-          </div>
-        `;
-        const btn = container.querySelector('#redeemCouponBtn');
-        btn.addEventListener('click', () => {
-          const map = readStorage(STORAGE_KEYS.coupons, {});
-          map[s.day] = true;
-          writeStorage(STORAGE_KEYS.coupons, map);
-          btn.textContent = '✓ Cupón guardado / canjeado ♡';
         });
         break;
       }
@@ -1479,11 +1573,8 @@
             </p>
             <article class="parchment-letter">
               ${paras}
+              ${s.finalNote ? `<p class="letter-closing">${escapeHtml(s.finalNote)}</p>` : ''}
             </article>
-            <div class="coupon-ticket">
-              <div class="coupon-kicker">REGALO EXTRA DE NAVIDAD</div>
-              <p style="margin:6px 0 0;font-weight:700;">${escapeHtml(s.giftCoupon)}</p>
-            </div>
           </div>
         `;
         break;
@@ -1677,6 +1768,7 @@
     populateBackdropLights();
     setupDialogBehaviors();
     updateCountdownUI();
+    updateTreeStar();
     renderCalendarGrid();
 
     const snowController = initSnowCanvas();
@@ -1686,20 +1778,23 @@
     ensureTemporalIfNeeded().then((loaded) => {
       if (loaded) {
         updateCountdownUI();
+        updateTreeStar();
         renderCalendarGrid();
       }
     });
 
-    // Refresca contador y desbloqueo de medianoche Perú automáticamente cada 30s
+    // Refresca contador, estrella y desbloqueo de medianoche Perú automáticamente cada 30s
     let lastPeruDay = getPeruNowParts().day;
     setInterval(() => {
       updateCountdownUI();
+      updateTreeStar();
       const nowDay = getPeruNowParts().day;
       if (nowDay !== lastPeruDay) {
         lastPeruDay = nowDay;
         renderCalendarGrid();
       }
     }, 30000);
+    window.setTreeStarDay = updateTreeStar;
   }
 
   if (document.readyState === 'loading') {

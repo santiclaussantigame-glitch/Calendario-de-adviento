@@ -21,10 +21,6 @@
     closing: 'Despedida / firma',
     intro: 'Texto introductorio',
     lines: 'Motivos / líneas (una por línea)',
-    couponTitle: 'Título del cupón',
-    couponCode: 'Código del cupón',
-    benefit: 'Beneficio / descripción',
-    validNote: 'Nota de validez',
     songTitle: 'Nombre de la canción',
     artist: 'Artista / dedicatoria',
     mediaUrl: 'Enlace MP3 / MP4 / YouTube (opcional)',
@@ -60,7 +56,7 @@
     'secretMessage', 'pactText', 'finalPromise', 'bonusMessage', 'validNote'
   ]);
 
-  const SKIP_KEYS = new Set(['day', 'type', 'melodyPreset', 'targetCount', 'secondaryHtml']);
+  const SKIP_KEYS = new Set(['day', 'type', 'melodyPreset', 'targetCount', 'secondaryHtml', 'game']);
 
   function readEdits() {
     try { return JSON.parse(localStorage.getItem(STORAGE_EDIT)) || {}; } catch { return {}; }

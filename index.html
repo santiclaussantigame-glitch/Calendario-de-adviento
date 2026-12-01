@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>24 días para Navidad, 24 sorpresas para ti ♡ — Arii</title>
-  <meta name="description" content="Calendario de Adviento romántico y mágico en el bosque navideño, creado especialmente para Arii.">
+  <meta name="description" content="Calendario de Adviento romántico y mágico junto al árbol de Navidad, creado especialmente para Arii.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -29,9 +29,9 @@
     </button>
   </div>
 
-  <!-- Main Enchanted Christmas Forest Scene -->
-  <main class="forest-scene" id="forestScene">
-    <!-- Sky, Moon, Distant Snowy Forest & Floating Glows -->
+  <!-- Main Enchanted Christmas Tree Scene -->
+  <main class="arbol-navidad-scene" id="arbolNavidadScene">
+    <!-- Sky, Moon, Distant Snowy Pines & Floating Glows -->
     <div class="sky-backdrop" aria-hidden="true">
       <div class="aurora-glow"></div>
       <div class="stars-layer" id="starsLayer"></div>
@@ -47,7 +47,7 @@
       </div>
 
       <!-- Distant Snowy Pine Silhouettes -->
-      <svg class="distant-forest" viewBox="0 0 1600 420" preserveAspectRatio="none">
+      <svg class="distant-arboles" viewBox="0 0 1600 420" preserveAspectRatio="none">
         <defs>
           <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stop-color="#0b1a22"/>
@@ -219,13 +219,13 @@
       </aside>
     </header>
 
-    <!-- Main 3-Column Storybook Stage: Left Forest | Center 24 Gifts | Right Cabin & Bear -->
+    <!-- Main 3-Column Storybook Stage: Left Christmas Tree | Center 24 Gifts | Right Cabin & Bear -->
     <div class="scene-stage">
       <!-- LEFT WING: Giant Decorated Christmas Tree, Signpost, Snowman, Lantern, Gifts -->
       <section class="wing-left" aria-hidden="true">
         <!-- Giant Left Christmas Tree -->
         <div class="big-tree-left">
-          <svg viewBox="0 0 420 620" class="tree-svg">
+          <svg viewBox="0 -38 420 658" class="tree-svg">
             <defs>
               <radialGradient id="treeGlow" cx="50%" cy="45%" r="55%">
                 <stop offset="0%" stop-color="#ffd578" stop-opacity="0.28"/>
@@ -296,6 +296,23 @@
               <circle class="tl t9" cx="275" cy="392" r="5" fill="#ffe48f"/>
               <circle class="tl t10" cx="205" cy="495" r="5.5" fill="#ffd978"/>
               <circle class="tl t11" cx="290" cy="495" r="5" fill="#ffe9a6"/>
+            </g>
+            <!-- Estrella dinámica del árbol (color y brillo según fecha de diciembre) -->
+            <g id="treeTopStar" class="tree-top-star" transform="translate(135, 22)" data-star-phase="preview">
+              <circle class="star-halo-outer" cx="0" cy="0" r="40" fill="currentColor"/>
+              <circle class="star-halo-inner" cx="0" cy="0" r="22" fill="currentColor"/>
+              <g class="star-rays" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                <line x1="0" y1="-36" x2="0" y2="-25"/>
+                <line x1="0" y1="25" x2="0" y2="36"/>
+                <line x1="-36" y1="0" x2="-25" y2="0"/>
+                <line x1="25" y1="0" x2="36" y2="0"/>
+                <line x1="-25" y1="-25" x2="-17" y2="-17"/>
+                <line x1="25" y1="-25" x2="17" y2="-17"/>
+                <line x1="-25" y1="25" x2="-17" y2="17"/>
+                <line x1="25" y1="25" x2="17" y2="17"/>
+              </g>
+              <polygon class="star-body" points="0,-24 6.8,-8.5 23.5,-7.5 10.6,3.8 14.8,20 0,11.2 -14.8,20 -10.6,3.8 -23.5,-7.5 -6.8,-8.5" fill="currentColor" stroke="#fff9df" stroke-width="1.5" stroke-linejoin="round"/>
+              <polygon class="star-core" points="0,-12 3.4,-4.2 11.5,-3.6 5.2,1.9 7.2,9.8 0,5.4 -7.2,9.8 -5.2,1.9 -11.5,-3.6 -3.4,-4.2" fill="#fffef5" opacity="0.85"/>
             </g>
           </svg>
         </div>
@@ -598,7 +615,7 @@
       </p>
       <p id="lockedUnlockDate" class="locked-date-pill"></p>
       <form method="dialog" class="dialog-actions">
-        <button type="submit" class="festive-btn primary-btn" autofocus>Volver al bosque ♡</button>
+        <button type="submit" class="festive-btn primary-btn" autofocus>Volver al árbol de Navidad ♡</button>
       </form>
     </div>
   </dialog>
@@ -632,6 +649,7 @@
 
   <!-- Load Editable Data & App Logic (classic scripts work smoothly on both HTTP and file://) -->
   <script src="data/surprises.js"></script>
+  <script src="games.js"></script>
   <script src="app.js"></script>
   <script src="admin-edit.js" defer></script>
 </body>
