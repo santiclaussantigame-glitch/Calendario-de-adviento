@@ -1824,75 +1824,100 @@ dialog.festive-dialog::backdrop {
 
   .scene-stage {
     grid-template-columns: 1fr;
-    gap: 18px;
-    padding: 8px 12px 24px;
+    gap: 20px;
+    padding: 8px 12px 44px;
   }
 
+  /* En celular, soltamos #bonus25Wrap del centro para bajarlo al final tras los personajes */
   .calendar-center {
+    display: contents;
+  }
+
+  .calendar-board {
     order: 1;
     width: 100%;
     max-width: 620px;
     margin: 0 auto;
   }
 
-  /* En móvil/tablet vertical, muñeco y osito flanquean abajo con sus carteles */
+  /* En móvil/tablet vertical, árbol completo + estrella visibles sin tapar y luego cabaña + osito */
   .wing-left,
   .wing-right {
-    min-height: auto;
-    align-items: center;
-    justify-content: center;
+    position: relative;
+    align-items: flex-end;
+    justify-content: flex-end;
   }
 
   .wing-left {
     order: 2;
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    min-height: 285px;
     flex-direction: row;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 16px;
-    padding-top: 8px;
+    justify-content: flex-end;
+    align-content: flex-end;
+    gap: 10px;
+    padding: 18px 4px 6px 120px;
   }
 
   .wing-right {
     order: 3;
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    min-height: 245px;
     flex-direction: row;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 16px;
+    justify-content: flex-start;
+    align-content: flex-end;
+    gap: 12px;
+    padding: 12px 115px 6px 4px;
+  }
+
+  .bonus-25-wrap {
+    order: 4;
+    position: relative;
+    z-index: 8;
+    width: 100%;
+    max-width: 620px;
+    margin: 6px auto 26px;
   }
 
   .big-tree-left {
     position: absolute;
-    left: -30px;
-    bottom: -10px;
-    width: 175px;
-    opacity: 0.95;
+    left: -24px;
+    bottom: 0;
+    width: 170px;
+    opacity: 0.96;
   }
 
   .cabin-and-tree {
     position: absolute;
-    right: -46px;
+    right: -30px;
     top: auto;
-    bottom: 6px;
+    bottom: 4px;
     width: 165px;
-    opacity: 0.88;
+    opacity: 0.92;
   }
 
   .signpost-left {
     position: relative;
     left: auto;
     bottom: auto;
-    margin: 6px 0;
+    margin: 0 4px 12px 0;
   }
 
   .signpost-pole {
     display: none;
   }
 
-  .ground-gifts-left { left: 2%; width: 145px; }
-  .ground-gifts-right { right: 2%; width: 145px; }
+  .ground-gifts-left { left: 2%; width: 135px; }
+  .ground-gifts-right { right: 2%; width: 135px; }
 
   .bear-wooden-sign {
-    margin-top: -16px;
+    margin-top: -20px;
   }
 }
 
