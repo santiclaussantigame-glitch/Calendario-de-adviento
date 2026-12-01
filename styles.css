@@ -1825,22 +1825,25 @@ dialog.festive-dialog::backdrop {
   .scene-stage {
     grid-template-columns: 1fr;
     gap: 20px;
-    padding: 8px 12px 44px;
+    padding: 8px 12px 116px;
   }
 
-  /* En celular, soltamos #bonus25Wrap del centro para bajarlo al final tras los personajes */
   .calendar-center {
-    display: contents;
-  }
-
-  .calendar-board {
     order: 1;
     width: 100%;
     max-width: 620px;
     margin: 0 auto;
   }
 
-  /* En móvil/tablet vertical, árbol completo + estrella visibles sin tapar y luego cabaña + osito */
+  .bonus-25-wrap {
+    position: relative;
+    z-index: 12;
+    margin-top: 14px;
+    will-change: transform;
+    transform: translate3d(0, var(--bonus25-ty, 0px), 0);
+  }
+
+  /* En móvil/tablet vertical, árbol con espacio completo para crecer fluido al bajar */
   .wing-left,
   .wing-right {
     position: relative;
@@ -1853,13 +1856,13 @@ dialog.festive-dialog::backdrop {
     width: 100%;
     max-width: 620px;
     margin: 0 auto;
-    min-height: 285px;
+    min-height: 350px;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: flex-end;
     align-content: flex-end;
     gap: 10px;
-    padding: 18px 4px 6px 120px;
+    padding: 24px 4px 6px 148px;
   }
 
   .wing-right {
@@ -1876,21 +1879,17 @@ dialog.festive-dialog::backdrop {
     padding: 12px 115px 6px 4px;
   }
 
-  .bonus-25-wrap {
-    order: 4;
-    position: relative;
-    z-index: 8;
-    width: 100%;
-    max-width: 620px;
-    margin: 6px auto 26px;
-  }
-
   .big-tree-left {
     position: absolute;
-    left: -24px;
+    left: -16px;
     bottom: 0;
-    width: 170px;
-    opacity: 0.96;
+    width: 175px;
+    opacity: 0.97;
+    transform-origin: 45% 100%;
+    will-change: transform;
+    transform:
+      translate3d(calc(var(--tree-focus, 0) * 32px), calc(var(--tree-focus, 0) * -4px), 0)
+      scale(calc(1 + var(--tree-focus, 0) * 0.26));
   }
 
   .cabin-and-tree {
@@ -2003,7 +2002,12 @@ dialog.festive-dialog::backdrop {
   }
 
   .snowman-svg {
-    width: 132px;
+    width: 112px;
+  }
+
+  .lantern-wrap {
+    width: 54px;
+    margin-left: -12px;
   }
 
   .teddy-svg {

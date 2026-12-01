@@ -1815,6 +1815,75 @@
   }
 
   /* ------------------------------------------------------------------------
+     9B. EFECTO SCROLL EN CELULAR: BONUS 25 DESLIZABLE + ÁRBOL IMPONENTE
+     ------------------------------------------------------------------------ */
+  function setupMobileScrollEffects() {
+    const bonusWrap = document.getElementById('bonus25Wrap');
+    const sceneStage = document.querySelector('.scene-stage');
+    const wingLeft = document.querySelector('.wing-left');
+    if (!bonusWrap || !sceneStage || !wingLeft) return;
+
+    let currentBonusTy = 0;
+    let rafPending = false;
+
+    const update = () => {
+      rafPending = false;
+      if (window.innerWidth > 920 || motionPaused) {
+        currentBonusTy = 0;
+        bonusWrap.style.setProperty('--bonus25-ty', '0px');
+        wingLeft.style.setProperty('--tree-focus', '0');
+        return;
+      }
+
+      const scrollY = window.scrollY || window.pageYOffset || 0;
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - vh);
+
+      const stageRect = sceneStage.getBoundingClientRect();
+      const bonusRect = bonusWrap.getBoundingClientRect();
+      const stageBottomDoc = stageRect.bottom + scrollY;
+      const bonusNaturalTopDoc = (bonusRect.top + scrollY) - currentBonusTy;
+      const bonusHeight = bonusRect.height || 64;
+
+      // Espacio cómodo al límite inferior de la página (arriba de los regalitos del suelo)
+      const targetTopDoc = stageBottomDoc - bonusHeight - 40;
+      const maxTravel = Math.max(0, targetTopDoc - bonusNaturalTopDoc);
+
+      // Empieza a bajar cuando el 25 tiene un margen cómodo respecto al ras inferior de la pantalla
+      const comfortBottomMargin = 20;
+      const triggerScroll = Math.max(0, bonusNaturalTopDoc + bonusHeight + comfortBottomMargin - vh);
+      const scrollSpan = Math.max(1, maxScroll - triggerScroll);
+
+      let ty = 0;
+      if (scrollY > triggerScroll && maxTravel > 0) {
+        const progress = Math.min(1, Math.max(0, (scrollY - triggerScroll) / scrollSpan));
+        ty = progress * maxTravel;
+      }
+
+      currentBonusTy = ty;
+      bonusWrap.style.setProperty('--bonus25-ty', `${ty.toFixed(1)}px`);
+
+      // Crecimiento fluido e imponente del árbol al bajar hacia la sección inferior
+      const treeRect = wingLeft.getBoundingClientRect();
+      const treeMidY = treeRect.top + treeRect.height * 0.48;
+      const rawFocus = (vh * 0.96 - treeMidY) / (vh * 0.44);
+      const treeFocus = Math.min(1, Math.max(0, rawFocus));
+      wingLeft.style.setProperty('--tree-focus', treeFocus.toFixed(3));
+    };
+
+    const scheduleUpdate = () => {
+      if (rafPending) return;
+      rafPending = true;
+      requestAnimationFrame(update);
+    };
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
+    window.addEventListener('load', scheduleUpdate);
+    update();
+  }
+
+  /* ------------------------------------------------------------------------
      10. INICIALIZACIÓN PRINCIPAL (RENDER INMEDIATO + UPGRADE TEMPORAL)
      ------------------------------------------------------------------------ */
   function init() {
@@ -1837,6 +1906,7 @@
 
     const snowController = initSnowCanvas();
     setupAmbientControls(snowController);
+    setupMobileScrollEffects();
 
     // Carga progresiva de Temporal polyfill sin bloquear el primer pintado
     ensureTemporalIfNeeded().then((loaded) => {
