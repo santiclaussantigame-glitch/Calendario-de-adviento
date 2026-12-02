@@ -304,7 +304,6 @@
   adminBar.id = 'adminBar';
   adminBar.className = 'hidden';
   adminBar.innerHTML = `<span>✏️ Modo edición activo</span>
-    <button type="button" id="adminStarBtn" title="Previsualizar estrella del árbol en Día 25 o Día 24">⭐ Estrella: 25</button>
     <button type="button" id="adminPublishBtn" title="Subir tus cambios a GitHub para que se vean en todos los dispositivos">☁️ Guardar para todos</button>
     <button type="button" id="adminDownloadBtn" title="Descargar archivo surprises.js">📥 Descargar</button>
     <button type="button" id="adminBarLock">🔒 Cerrar</button>`;
@@ -417,9 +416,6 @@
   function activateAdminMode() {
     adminUnlocked = true;
     window.__ADMIN_UNLOCKED__ = true;
-    window.__ADMIN_STAR_DAY__ = window.__ADMIN_STAR_DAY__ || 25;
-    const starBtn = document.getElementById('adminStarBtn');
-    if (starBtn) starBtn.textContent = `⭐ Estrella: ${window.__ADMIN_STAR_DAY__}`;
     lockBtn.textContent = '🔓';
     lockBtn.classList.add('unlocked');
     lockBtn.setAttribute('aria-label', 'Cerrar modo edición');
@@ -770,13 +766,6 @@
   document.getElementById('adminConfirmBtn').addEventListener('click', attemptUnlock);
   document.getElementById('adminCancelBtn').addEventListener('click', closePasswordModal);
   document.getElementById('adminBarLock').addEventListener('click', lockAdminMode);
-  document.getElementById('adminStarBtn').addEventListener('click', () => {
-    window.__ADMIN_STAR_DAY__ = window.__ADMIN_STAR_DAY__ === 25 ? 24 : 25;
-    document.getElementById('adminStarBtn').textContent = `⭐ Estrella: ${window.__ADMIN_STAR_DAY__}`;
-    if (typeof window.setTreeStarDay === 'function') {
-      window.setTreeStarDay();
-    }
-  });
   document.getElementById('adminPublishBtn').addEventListener('click', openPublishDialog);
   document.getElementById('adminDownloadBtn').addEventListener('click', downloadSurprisesFile);
   document.getElementById('ghConfirmPublishBtn').addEventListener('click', () => publishToGitHub(false));

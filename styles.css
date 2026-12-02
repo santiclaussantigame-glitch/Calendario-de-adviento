@@ -806,56 +806,55 @@ body {
 }
 
 /* 1. MODO LECTOR — Disponible / sin abrir aún (hoy o días pasados):
-      Trasfondo lumínico navideño BLANCO con toquecín de ROJO y ROSITA */
+      Trasfondo lumínico navideño BLANCO sutil con toquecín de ROJO y ROSITA */
 body:not(.admin-mode) .gift-tile:is(.is-available-today, .is-past-available)::before {
   content: '';
   position: absolute;
-  inset: -7px;
-  border-radius: 18px;
+  inset: -4px;
+  border-radius: 16px;
   background: radial-gradient(
     circle at 50% 48%,
-    rgba(255, 253, 252, 0.78) 0%,
-    rgba(255, 198, 214, 0.52) 42%,
-    rgba(224, 68, 92, 0.34) 68%,
-    transparent 88%
+    rgba(255, 252, 252, 0.36) 0%,
+    rgba(255, 178, 200, 0.24) 46%,
+    rgba(218, 60, 86, 0.14) 72%,
+    transparent 90%
   );
   box-shadow:
-    0 0 18px rgba(255, 245, 247, 0.48),
-    0 0 26px rgba(244, 114, 152, 0.38);
+    0 0 10px rgba(255, 244, 246, 0.24),
+    0 0 14px rgba(235, 102, 138, 0.18);
   z-index: -1;
   pointer-events: none;
 }
 
 body:not(.admin-mode) .gift-tile:is(.is-available-today, .is-past-available) .gift-art-svg {
   filter:
-    drop-shadow(0 0 10px rgba(255, 246, 248, 0.78))
-    drop-shadow(0 0 16px rgba(255, 130, 165, 0.58))
-    drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45));
+    drop-shadow(0 0 6px rgba(255, 200, 216, 0.36))
+    drop-shadow(0 5px 9px rgba(0, 0, 0, 0.45));
 }
 
 @media (prefers-reduced-motion: no-preference) {
   body:not(.admin-mode) .gift-tile.is-available-today::before {
-    animation: festiveWhitePinkGlow 2.4s ease-in-out infinite alternate;
+    animation: festiveWhitePinkGlow 2.6s ease-in-out infinite alternate;
   }
 }
 
 /* 2. MODO LECTOR — Ya abierto / leído:
-      Trasfondo y borde con BRILLO DORADO bonito */
+      Trasfondo y borde con BRILLO DORADO cálido y natural */
 body:not(.admin-mode) .gift-tile.is-opened::before {
   content: '';
   position: absolute;
-  inset: -8px;
-  border-radius: 18px;
+  inset: -5px;
+  border-radius: 16px;
   background: radial-gradient(
     circle at 50% 48%,
-    rgba(255, 232, 148, 0.72) 0%,
-    rgba(255, 194, 72, 0.42) 48%,
-    rgba(217, 140, 32, 0.16) 72%,
+    rgba(255, 228, 138, 0.42) 0%,
+    rgba(255, 190, 68, 0.24) 50%,
+    rgba(217, 140, 32, 0.1) 74%,
     transparent 90%
   );
   box-shadow:
-    0 0 18px rgba(255, 216, 110, 0.52),
-    inset 0 0 12px rgba(255, 235, 165, 0.35);
+    0 0 12px rgba(255, 214, 108, 0.3),
+    inset 0 0 8px rgba(255, 235, 165, 0.2);
   z-index: -1;
   pointer-events: none;
 }
@@ -863,36 +862,34 @@ body:not(.admin-mode) .gift-tile.is-opened::before {
 body:not(.admin-mode) .gift-tile.is-opened .gift-art-svg {
   opacity: 0.98;
   filter:
-    drop-shadow(0 0 11px rgba(255, 216, 108, 0.85))
-    drop-shadow(0 0 20px rgba(255, 178, 56, 0.45))
-    drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45));
+    drop-shadow(0 0 7px rgba(255, 214, 108, 0.46))
+    drop-shadow(0 5px 9px rgba(0, 0, 0, 0.45));
 }
 
-/* 3. MODO ADMINISTRADOR / EDITOR — Todos con trasfondo blanquito con rojo/rosita */
+/* 3. MODO ADMINISTRADOR / EDITOR — Todos con trasfondo blanquito sutil con rojo/rosita */
 body.admin-mode .gift-tile::before {
   content: '';
   position: absolute;
-  inset: -7px;
-  border-radius: 18px;
+  inset: -4px;
+  border-radius: 16px;
   background: radial-gradient(
     circle at 50% 48%,
-    rgba(255, 253, 252, 0.72) 0%,
-    rgba(255, 198, 214, 0.46) 44%,
-    rgba(224, 68, 92, 0.28) 68%,
-    transparent 88%
+    rgba(255, 252, 252, 0.28) 0%,
+    rgba(255, 178, 200, 0.18) 46%,
+    rgba(218, 60, 86, 0.1) 72%,
+    transparent 90%
   );
   box-shadow:
-    0 0 15px rgba(255, 245, 247, 0.42),
-    0 0 22px rgba(244, 114, 152, 0.3);
+    0 0 8px rgba(255, 244, 246, 0.18),
+    0 0 12px rgba(235, 102, 138, 0.13);
   z-index: -1;
   pointer-events: none;
 }
 
 body.admin-mode .gift-tile .gift-art-svg {
   filter:
-    drop-shadow(0 0 9px rgba(255, 246, 248, 0.65))
-    drop-shadow(0 0 14px rgba(255, 130, 165, 0.42))
-    drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45));
+    drop-shadow(0 0 5px rgba(255, 200, 216, 0.26))
+    drop-shadow(0 5px 9px rgba(0, 0, 0, 0.45));
 }
 
 /* Insignia de candado (regalo bloqueado) y estrella interactiva de favorito */
@@ -1723,18 +1720,18 @@ dialog.festive-dialog::backdrop {
 
 @keyframes festiveWhitePinkGlow {
   0% {
-    opacity: 0.85;
-    transform: scale(0.97);
+    opacity: 0.78;
+    transform: scale(0.98);
     box-shadow:
-      0 0 14px rgba(255, 245, 247, 0.42),
-      0 0 22px rgba(244, 114, 152, 0.34);
+      0 0 8px rgba(255, 244, 246, 0.2),
+      0 0 12px rgba(235, 102, 138, 0.14);
   }
   100% {
     opacity: 1;
-    transform: scale(1.03);
+    transform: scale(1.02);
     box-shadow:
-      0 0 22px rgba(255, 250, 252, 0.72),
-      0 0 32px rgba(235, 78, 115, 0.52);
+      0 0 12px rgba(255, 248, 250, 0.34),
+      0 0 18px rgba(235, 92, 128, 0.24);
   }
 }
 
@@ -1985,47 +1982,47 @@ dialog.festive-dialog::backdrop {
 
   body:not(.admin-mode) .gift-tile:is(.is-available-today, .is-past-available, .is-opened)::before,
   body.admin-mode .gift-tile::before {
-    inset: -5px;
-    border-radius: 16px;
+    inset: -3px;
+    border-radius: 14px;
   }
 
   body:not(.admin-mode) .gift-tile:is(.is-available-today, .is-past-available)::before {
     background: radial-gradient(
       circle at 50% 48%,
-      rgba(255, 253, 252, 0.86) 0%,
-      rgba(255, 192, 212, 0.6) 44%,
-      rgba(224, 68, 92, 0.4) 70%,
+      rgba(255, 252, 252, 0.38) 0%,
+      rgba(255, 182, 204, 0.26) 46%,
+      rgba(218, 60, 86, 0.15) 72%,
       transparent 90%
     );
     box-shadow:
-      0 0 16px rgba(255, 245, 247, 0.58),
-      0 0 24px rgba(244, 114, 152, 0.46);
+      0 0 9px rgba(255, 244, 246, 0.24),
+      0 0 13px rgba(235, 102, 138, 0.18);
   }
 
   body:not(.admin-mode) .gift-tile.is-opened::before {
     background: radial-gradient(
       circle at 50% 48%,
-      rgba(255, 234, 152, 0.82) 0%,
-      rgba(255, 194, 72, 0.52) 48%,
-      rgba(217, 140, 32, 0.24) 74%,
-      transparent 92%
+      rgba(255, 230, 142, 0.44) 0%,
+      rgba(255, 190, 68, 0.24) 48%,
+      rgba(217, 140, 32, 0.1) 74%,
+      transparent 90%
     );
     box-shadow:
-      0 0 16px rgba(255, 216, 110, 0.64),
-      inset 0 0 10px rgba(255, 235, 165, 0.42);
+      0 0 10px rgba(255, 214, 108, 0.32),
+      inset 0 0 6px rgba(255, 235, 165, 0.2);
   }
 
   body.admin-mode .gift-tile::before {
     background: radial-gradient(
       circle at 50% 48%,
-      rgba(255, 253, 252, 0.8) 0%,
-      rgba(255, 192, 212, 0.54) 44%,
-      rgba(224, 68, 92, 0.34) 70%,
+      rgba(255, 252, 252, 0.3) 0%,
+      rgba(255, 182, 204, 0.2) 46%,
+      rgba(218, 60, 86, 0.12) 72%,
       transparent 90%
     );
     box-shadow:
-      0 0 14px rgba(255, 245, 247, 0.5),
-      0 0 20px rgba(244, 114, 152, 0.38);
+      0 0 8px rgba(255, 244, 246, 0.2),
+      0 0 11px rgba(235, 102, 138, 0.14);
   }
 
   .gift-fav-btn {
@@ -2115,30 +2112,30 @@ dialog.festive-dialog::backdrop {
 }
 
 @keyframes treeStarPulse {
-  0% { filter: drop-shadow(0 0 8px var(--star-color, #ffe394)); }
-  100% { filter: drop-shadow(0 0 18px var(--star-color, #ffe394)); }
+  0% { filter: drop-shadow(0 0 6px var(--star-color, #ffe394)); }
+  100% { filter: drop-shadow(0 0 12px var(--star-color, #ffe394)); }
 }
 
 @keyframes treeStarVaried {
-  0%   { color: #ff5c7a; filter: drop-shadow(0 0 var(--star-glow, 14px) #ff5c7a); }
-  20%  { color: #ffb347; filter: drop-shadow(0 0 var(--star-glow, 16px) #ffb347); }
-  40%  { color: #5ce1e6; filter: drop-shadow(0 0 var(--star-glow, 16px) #5ce1e6); }
-  60%  { color: #a78bfa; filter: drop-shadow(0 0 var(--star-glow, 17px) #a78bfa); }
-  80%  { color: #6ee7b7; filter: drop-shadow(0 0 var(--star-glow, 18px) #6ee7b7); }
-  100% { color: #ff7eb6; filter: drop-shadow(0 0 var(--star-glow, 20px) #ff7eb6); }
+  0%   { color: #ff5c7a; filter: drop-shadow(0 0 var(--star-glow, 10px) #ff5c7a); }
+  20%  { color: #ffb347; filter: drop-shadow(0 0 var(--star-glow, 11px) #ffb347); }
+  40%  { color: #5ce1e6; filter: drop-shadow(0 0 var(--star-glow, 11px) #5ce1e6); }
+  60%  { color: #a78bfa; filter: drop-shadow(0 0 var(--star-glow, 12px) #a78bfa); }
+  80%  { color: #6ee7b7; filter: drop-shadow(0 0 var(--star-glow, 12px) #6ee7b7); }
+  100% { color: #ff7eb6; filter: drop-shadow(0 0 var(--star-glow, 13px) #ff7eb6); }
 }
 
 @keyframes treeStarClassic {
-  0%   { filter: drop-shadow(0 0 16px #ffd447) drop-shadow(0 0 28px rgba(255, 215, 0, 0.7)); }
-  100% { filter: drop-shadow(0 0 26px #ffe680) drop-shadow(0 0 44px rgba(255, 224, 102, 0.92)); }
+  0%   { filter: drop-shadow(0 0 10px #ffd447) drop-shadow(0 0 18px rgba(255, 215, 0, 0.45)); }
+  100% { filter: drop-shadow(0 0 16px #ffe680) drop-shadow(0 0 26px rgba(255, 224, 102, 0.65)); }
 }
 
 @keyframes treeStarMax25 {
   0% {
-    filter: drop-shadow(0 0 22px #ffe066) drop-shadow(0 0 42px #ffd700) drop-shadow(0 0 65px rgba(255, 240, 170, 0.85));
+    filter: drop-shadow(0 0 14px #ffe066) drop-shadow(0 0 26px rgba(255, 215, 0, 0.68));
   }
   100% {
-    filter: drop-shadow(0 0 34px #fff7c2) drop-shadow(0 0 62px #ffd700) drop-shadow(0 0 90px rgba(255, 245, 190, 1));
+    filter: drop-shadow(0 0 22px #fff7c2) drop-shadow(0 0 38px rgba(255, 225, 110, 0.86));
   }
 }
 

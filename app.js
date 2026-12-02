@@ -201,7 +201,7 @@
     let effectiveDay = overrideDay;
     if (effectiveDay === null) {
       if (window.__ADMIN_UNLOCKED__) {
-        effectiveDay = window.__ADMIN_STAR_DAY__ || 25;
+        effectiveDay = 25;
       } else if (now.year > targetYear || (now.year === targetYear && now.month > 12)) {
         effectiveDay = 25;
       } else if (now.year < targetYear || now.month < 12) {
@@ -214,10 +214,10 @@
     if (effectiveDay <= 0) {
       starEl.dataset.starPhase = 'preview';
       starEl.style.setProperty('--star-color', '#ffe699');
-      starEl.style.setProperty('--star-glow', '10px');
-      starEl.style.setProperty('--star-halo-outer', '0.16');
-      starEl.style.setProperty('--star-halo-inner', '0.35');
-      starEl.style.setProperty('--star-rays-opacity', '0.45');
+      starEl.style.setProperty('--star-glow', '8px');
+      starEl.style.setProperty('--star-halo-outer', '0.10');
+      starEl.style.setProperty('--star-halo-inner', '0.24');
+      starEl.style.setProperty('--star-rays-opacity', '0.36');
       starEl.setAttribute('transform', 'translate(135, 22) scale(0.95)');
       return;
     }
@@ -225,10 +225,10 @@
     if (effectiveDay === 1) {
       starEl.dataset.starPhase = 'day1';
       starEl.style.setProperty('--star-color', '#ff5c7a');
-      starEl.style.setProperty('--star-glow', '12px');
-      starEl.style.setProperty('--star-halo-outer', '0.20');
-      starEl.style.setProperty('--star-halo-inner', '0.42');
-      starEl.style.setProperty('--star-rays-opacity', '0.55');
+      starEl.style.setProperty('--star-glow', '9px');
+      starEl.style.setProperty('--star-halo-outer', '0.12');
+      starEl.style.setProperty('--star-halo-inner', '0.28');
+      starEl.style.setProperty('--star-rays-opacity', '0.42');
       starEl.setAttribute('transform', 'translate(135, 22) scale(1)');
       return;
     }
@@ -236,14 +236,14 @@
     if (effectiveDay >= 2 && effectiveDay <= 23) {
       const progress = (effectiveDay - 1) / 23;
       const color = VARIED_STAR_COLORS[(effectiveDay - 1) % VARIED_STAR_COLORS.length];
-      const glowPx = Math.round(13 + progress * 11);
-      const scale = (1 + progress * 0.1).toFixed(3);
+      const glowPx = Math.round(10 + progress * 7);
+      const scale = (1 + progress * 0.08).toFixed(3);
       starEl.dataset.starPhase = 'varied';
       starEl.style.setProperty('--star-color', color);
       starEl.style.setProperty('--star-glow', `${glowPx}px`);
-      starEl.style.setProperty('--star-halo-outer', (0.22 + progress * 0.14).toFixed(2));
-      starEl.style.setProperty('--star-halo-inner', (0.45 + progress * 0.18).toFixed(2));
-      starEl.style.setProperty('--star-rays-opacity', (0.58 + progress * 0.24).toFixed(2));
+      starEl.style.setProperty('--star-halo-outer', (0.13 + progress * 0.1).toFixed(2));
+      starEl.style.setProperty('--star-halo-inner', (0.3 + progress * 0.14).toFixed(2));
+      starEl.style.setProperty('--star-rays-opacity', (0.45 + progress * 0.22).toFixed(2));
       starEl.setAttribute('transform', `translate(135, 22) scale(${scale})`);
       return;
     }
@@ -251,22 +251,22 @@
     if (effectiveDay === 24) {
       starEl.dataset.starPhase = 'classic-24';
       starEl.style.setProperty('--star-color', '#ffd700');
-      starEl.style.setProperty('--star-glow', '24px');
-      starEl.style.setProperty('--star-halo-outer', '0.38');
-      starEl.style.setProperty('--star-halo-inner', '0.68');
-      starEl.style.setProperty('--star-rays-opacity', '0.88');
-      starEl.setAttribute('transform', 'translate(135, 22) scale(1.12)');
+      starEl.style.setProperty('--star-glow', '15px');
+      starEl.style.setProperty('--star-halo-outer', '0.22');
+      starEl.style.setProperty('--star-halo-inner', '0.45');
+      starEl.style.setProperty('--star-rays-opacity', '0.72');
+      starEl.setAttribute('transform', 'translate(135, 22) scale(1.08)');
       return;
     }
 
     // Día 25 (y posteriores): color clásico dorado en su punto máximo de brillantez
     starEl.dataset.starPhase = 'classic-25';
     starEl.style.setProperty('--star-color', '#ffe45e');
-    starEl.style.setProperty('--star-glow', '34px');
-    starEl.style.setProperty('--star-halo-outer', '0.55');
-    starEl.style.setProperty('--star-halo-inner', '0.88');
-    starEl.style.setProperty('--star-rays-opacity', '1');
-    starEl.setAttribute('transform', 'translate(135, 22) scale(1.22)');
+    starEl.style.setProperty('--star-glow', '20px');
+    starEl.style.setProperty('--star-halo-outer', '0.32');
+    starEl.style.setProperty('--star-halo-inner', '0.58');
+    starEl.style.setProperty('--star-rays-opacity', '0.88');
+    starEl.setAttribute('transform', 'translate(135, 22) scale(1.15)');
   }
 
   function updateCountdownUI() {
