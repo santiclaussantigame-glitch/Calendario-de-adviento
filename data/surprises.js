@@ -62,9 +62,9 @@ window.ADVENT_SURPRISES = {
   "2": {
     "day": 2,
     "type": "revelado-progresivo",
-    "typeLabel": "Mensaje progresivo",
+    "typeLabel": "Para mi noviecita churra♡",
     "title": "7 pequeños motivos por los que te adoro",
-    "intro": "Toca cada luz dorada para ir descubriendo una razón especial:",
+    "intro": "Pulsa cada detallito en ordeenn porfavoor,espero te guste mucho cada uno corazón de melon🫶🏻💕",
     "lines": [
       "1. Por la calidez que transmites y por tu amor incondicional que me das incluso en los días más grises.",
       "2. Por tu forma tan única y tierna de actuar en las circunstancias sea cual sea.",
