@@ -153,8 +153,8 @@ window.ADVENT_SURPRISES = {
     "artist": "Dedicada especialmente para ti mi peque churra✨💕",
     "mediaUrl": "https://www.youtube.com/watch?v=mskcCXoMFtQ&list=RDgwbmL8UaxAI&index=2",
     "melodyPreset": "romantic",
-    "lyricsQuote": "“Si pudiera elegir una melodía para acompañar este diciembre, sería cualquiera que nos encuentre tomados de la mano.”",
-    "note": "te amo lorena",
+    "lyricsQuote": "“Si pudiera elegir una melodía para acompañar este diciembre y el resto de mi vida, sería la que me suene a que vamos a estar tomados de la mano por siempre hasta el fin de los tiempos💕.”",
+    "note": "te amo lorena, de todo lo que deseo en mi mundo sin duda tu eres todo lo que yo llevo deseando mi vida entera, una mujer como tu con tus hermosos valores y educación, con tu personalidad única y muy singular, con tus detalles que me encantan, con lo femenina y similar que eres conmigo, con lo coqueta y aventada que solo lo demuestras a mi lado, con el amor infinito que tienes para dar sin cansancio y la paciencia que lo pones en práctica en más de una ocasión, te amo ,gracias por ser mi novia y futura esposa✨️💕🫶🏻🥺.",
     "game": {
       "type": "puzzle",
       "title": "Rompecabezas de melodía navideña",
