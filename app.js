@@ -1817,7 +1817,8 @@
   }
 
   /* ------------------------------------------------------------------------
-     9B. EFECTO SCROLL EN CELULAR: BONUS 25 DESLIZABLE + ÁRBOL IMPONENTE
+     9B. EFECTO SCROLL FLUIDO EN CELULAR: BONUS 25 + ÁRBOL IMPONENTE
+     Usa smoothstep + interpolación amortiguada (lerp) independiente de FPS
      ------------------------------------------------------------------------ */
   function setupMobileScrollEffects() {
     const bonusWrap = document.getElementById('bonus25Wrap');
@@ -1825,15 +1826,19 @@
     const wingLeft = document.querySelector('.wing-left');
     if (!bonusWrap || !sceneStage || !wingLeft) return;
 
-    let currentBonusTy = 0;
-    let rafPending = false;
+    const smoothstep = (t) => t * t * (3 - 2 * t);
 
-    const update = () => {
-      rafPending = false;
+    let currentBonusTy = 0;
+    let targetBonusTy = 0;
+    let currentTreeFocus = 0;
+    let targetTreeFocus = 0;
+    let animId = null;
+    let lastTime = 0;
+
+    const computeTargets = () => {
       if (window.innerWidth > 920 || motionPaused) {
-        currentBonusTy = 0;
-        bonusWrap.style.setProperty('--bonus25-ty', '0px');
-        wingLeft.style.setProperty('--tree-focus', '0');
+        targetBonusTy = 0;
+        targetTreeFocus = 0;
         return;
       }
 
@@ -1847,42 +1852,79 @@
       const bonusNaturalTopDoc = (bonusRect.top + scrollY) - currentBonusTy;
       const bonusHeight = bonusRect.height || 64;
 
-      // Espacio cómodo al límite inferior de la página (arriba de los regalitos del suelo)
-      const targetTopDoc = stageBottomDoc - bonusHeight - 40;
+      const targetTopDoc = stageBottomDoc - bonusHeight - 36;
       const maxTravel = Math.max(0, targetTopDoc - bonusNaturalTopDoc);
 
-      // Empieza a bajar cuando el 25 tiene un margen cómodo respecto al ras inferior de la pantalla
       const comfortBottomMargin = 20;
       const triggerScroll = Math.max(0, bonusNaturalTopDoc + bonusHeight + comfortBottomMargin - vh);
       const scrollSpan = Math.max(1, maxScroll - triggerScroll);
 
-      let ty = 0;
-      if (scrollY > triggerScroll && maxTravel > 0) {
-        const progress = Math.min(1, Math.max(0, (scrollY - triggerScroll) / scrollSpan));
-        ty = progress * maxTravel;
+      if (scrollY <= triggerScroll || maxTravel <= 0) {
+        targetBonusTy = 0;
+      } else {
+        const rawProgress = Math.min(1, Math.max(0, (scrollY - triggerScroll) / scrollSpan));
+        targetBonusTy = smoothstep(rawProgress) * maxTravel;
       }
 
-      currentBonusTy = ty;
-      bonusWrap.style.setProperty('--bonus25-ty', `${ty.toFixed(1)}px`);
-
-      // Crecimiento fluido e imponente del árbol al bajar hacia la sección inferior
       const treeRect = wingLeft.getBoundingClientRect();
-      const treeMidY = treeRect.top + treeRect.height * 0.48;
-      const rawFocus = (vh * 0.96 - treeMidY) / (vh * 0.44);
-      const treeFocus = Math.min(1, Math.max(0, rawFocus));
-      wingLeft.style.setProperty('--tree-focus', treeFocus.toFixed(3));
+      const treeMidY = treeRect.top + treeRect.height * 0.5;
+      const rawFocus = Math.min(1, Math.max(0, (vh * 0.96 - treeMidY) / (vh * 0.45)));
+      targetTreeFocus = smoothstep(rawFocus);
     };
 
-    const scheduleUpdate = () => {
-      if (rafPending) return;
-      rafPending = true;
-      requestAnimationFrame(update);
+    const tick = (now) => {
+      if (!lastTime) lastTime = now;
+      const dt = Math.min(0.05, Math.max(0.001, (now - lastTime) / 1000));
+      lastTime = now;
+
+      if (window.innerWidth > 920 || motionPaused) {
+        currentBonusTy = 0;
+        currentTreeFocus = 0;
+        bonusWrap.style.setProperty('--bonus25-ty', '0px');
+        wingLeft.style.setProperty('--tree-focus', '0');
+        animId = null;
+        lastTime = 0;
+        return;
+      }
+
+      const bonusAlpha = 1 - Math.exp(-12 * dt);
+      const treeAlpha = 1 - Math.exp(-8.5 * dt);
+
+      currentBonusTy += (targetBonusTy - currentBonusTy) * bonusAlpha;
+      currentTreeFocus += (targetTreeFocus - currentTreeFocus) * treeAlpha;
+
+      const bonusDone = Math.abs(targetBonusTy - currentBonusTy) < 0.15;
+      const treeDone = Math.abs(targetTreeFocus - currentTreeFocus) < 0.002;
+      if (bonusDone) currentBonusTy = targetBonusTy;
+      if (treeDone) currentTreeFocus = targetTreeFocus;
+
+      bonusWrap.style.setProperty('--bonus25-ty', `${currentBonusTy.toFixed(2)}px`);
+      wingLeft.style.setProperty('--tree-focus', currentTreeFocus.toFixed(4));
+
+      if (bonusDone && treeDone) {
+        animId = null;
+        lastTime = 0;
+      } else {
+        animId = requestAnimationFrame(tick);
+      }
     };
 
-    window.addEventListener('scroll', scheduleUpdate, { passive: true });
-    window.addEventListener('resize', scheduleUpdate, { passive: true });
-    window.addEventListener('load', scheduleUpdate);
-    update();
+    const onTrigger = () => {
+      computeTargets();
+      if (!animId) {
+        lastTime = 0;
+        animId = requestAnimationFrame(tick);
+      }
+    };
+
+    window.addEventListener('scroll', onTrigger, { passive: true });
+    window.addEventListener('resize', onTrigger, { passive: true });
+    window.addEventListener('load', onTrigger);
+    computeTargets();
+    currentBonusTy = targetBonusTy;
+    currentTreeFocus = targetTreeFocus;
+    bonusWrap.style.setProperty('--bonus25-ty', `${currentBonusTy.toFixed(2)}px`);
+    wingLeft.style.setProperty('--tree-focus', currentTreeFocus.toFixed(4));
   }
 
   /* ------------------------------------------------------------------------

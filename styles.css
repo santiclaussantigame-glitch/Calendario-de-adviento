@@ -1816,20 +1816,22 @@ dialog.festive-dialog::backdrop {
   }
 
   .distant-arboles {
-    height: 290px;
+    height: clamp(370px, 46dvh, 470px);
+    transform: scale(1.1);
+    transform-origin: bottom center;
   }
 
   .moon-wrap {
-    right: 8%;
-    top: 16px;
-    width: 68px;
-    height: 68px;
+    right: 6%;
+    top: 14px;
+    width: 74px;
+    height: 74px;
   }
 
   .scene-stage {
     grid-template-columns: 1fr;
-    gap: 20px;
-    padding: 8px 12px 116px;
+    gap: 12px;
+    padding: 8px 12px 112px;
   }
 
   .calendar-center {
@@ -1847,7 +1849,7 @@ dialog.festive-dialog::backdrop {
     transform: translate3d(0, var(--bonus25-ty, 0px), 0);
   }
 
-  /* En móvil/tablet vertical, árbol con espacio completo para crecer fluido al bajar */
+  /* En móvil/tablet vertical, suelo nevado nivelado bajo árbol, muñeco, cabaña y osito */
   .wing-left,
   .wing-right {
     position: relative;
@@ -1855,18 +1857,37 @@ dialog.festive-dialog::backdrop {
     justify-content: flex-end;
   }
 
+  .wing-left::after,
+  .wing-right::after {
+    content: '';
+    position: absolute;
+    left: -18px;
+    right: -18px;
+    bottom: -8px;
+    height: 46px;
+    border-radius: 50% 50% 0 0 / 26px 26px 0 0;
+    background: radial-gradient(
+      ellipse at 50% 100%,
+      rgba(232, 241, 250, 0.34) 0%,
+      rgba(198, 220, 242, 0.18) 58%,
+      rgba(198, 220, 242, 0) 100%
+    );
+    z-index: 0;
+    pointer-events: none;
+  }
+
   .wing-left {
     order: 2;
     width: 100%;
     max-width: 620px;
     margin: 0 auto;
-    min-height: 350px;
+    min-height: 335px;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: flex-end;
-    align-content: flex-end;
-    gap: 10px;
-    padding: 24px 4px 6px 148px;
+    align-items: flex-end;
+    gap: 8px;
+    padding: 20px 6px 10px 142px;
   }
 
   .wing-right {
@@ -1874,46 +1895,58 @@ dialog.festive-dialog::backdrop {
     width: 100%;
     max-width: 620px;
     margin: 0 auto;
-    min-height: 245px;
+    min-height: 240px;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: flex-start;
-    align-content: flex-end;
-    gap: 12px;
-    padding: 12px 115px 6px 4px;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 12px 115px 10px 6px;
   }
 
   .big-tree-left {
     position: absolute;
     left: -16px;
-    bottom: 0;
+    bottom: 2px;
     width: 175px;
-    opacity: 0.97;
-    transform-origin: 45% 100%;
+    opacity: 0.98;
+    transform-origin: 42% 100%;
     will-change: transform;
     transform:
-      translate3d(calc(var(--tree-focus, 0) * 32px), calc(var(--tree-focus, 0) * -4px), 0)
-      scale(calc(1 + var(--tree-focus, 0) * 0.26));
+      translate3d(calc(var(--tree-focus, 0) * 26px), 0px, 0)
+      scale(calc(1 + var(--tree-focus, 0) * 0.22));
   }
 
   .cabin-and-tree {
     position: absolute;
     right: -18px;
     top: auto;
-    bottom: 4px;
+    bottom: 2px;
     width: 165px;
-    opacity: 0.94;
+    opacity: 0.96;
   }
 
   .signpost-left {
-    position: relative;
-    left: auto;
-    bottom: auto;
-    margin: 0 4px 12px 0;
+    position: absolute;
+    left: clamp(92px, 28%, 145px);
+    bottom: 52px;
+    margin: 0;
+    z-index: 3;
+    transform: scale(0.84);
+    transform-origin: bottom center;
   }
 
   .signpost-pole {
-    display: none;
+    display: block;
+    bottom: -58px;
+  }
+
+  .snowman-and-lantern {
+    margin-bottom: 0;
+  }
+
+  .teddy-and-sign {
+    margin-bottom: 0;
   }
 
   .ground-gifts-left { left: 2%; width: 135px; }
