@@ -13,7 +13,7 @@ window.ADVENT_SURPRISES = {
   "1": {
     "day": 1,
     "type": "carta-sobre",
-    "typeLabel": "Carta en sobre",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "El comienzo de nuestro primer diciembre ",
     "salutation": "Mi amada Arii,",
     "paragraphs": [
@@ -62,9 +62,9 @@ window.ADVENT_SURPRISES = {
   "2": {
     "day": 2,
     "type": "revelado-progresivo",
-    "typeLabel": "Para mi noviecita churraa💕",
-    "title": "Descubre estos pequeños detallitos por los que te amo y adoro con toda mi alma♡",
-    "intro": "Toca cada luz dorada para ir descubriendo una razón especial:",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
+    "title": "7 Detallitos por los que te amo y adoro con toda mi alma.✨💕",
+    "intro": "Pulsa en orden porfavooorr cada detallito especialmente echo para tiip💕:",
     "lines": [
       "1. Por la calidez que transmites y por tu amor incondicional que me das incluso en los días más grises.",
       "2. Por tu forma tan única y tierna de actuar en las circunstancias sea cual sea.",
@@ -72,9 +72,7 @@ window.ADVENT_SURPRISES = {
       "4. Por tu risa que es mi sonido favorito en todo el mundo y tus gestos que me transmiten un sentimiento de paz y calma justo cuando más lo necesito.",
       "5. Por lo mucho que me inspiras a hacer tantas cositas que no hacia antes y por ser mis ganas de ser mejor cada día porque lo quiero contigo no lo quiero con nadie más.",
       "6. Porque estar a tu lado se siente como llegar a casa, me siento en mi lugar seguro me haces sentirme un niño chiquito una vez mas.",
-      "7. Porque pase lo que pase se que estas para mi como yo estoy para ti,incondicionalmente amandote apesar de todo lo malo porque me importa mucho más lo bueno que hemos creado tu y yo.",
-      "8. Amo a la niña que aún permanece dentro de ti y solo sale a mi lado con mucho amor para dar y sobre todo recibir,amoooo.",
-      "9. Y porque haces que esta Navidad en particular sea muy especial y tenga un brillo incomparable tan solo por estar tu presente♡"
+      "7. Y porque haces que esta Navidad en particular sea muy especial y tenga un brillo incomparable tan solo por estar tu presente♡"
     ],
     "game": {
       "type": "memory",
@@ -94,7 +92,7 @@ window.ADVENT_SURPRISES = {
   "3": {
     "day": 3,
     "type": "carta-sobre",
-    "typeLabel": "Carta en sobre",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "Un abrazo guardado en este sobre",
     "salutation": "Para mi Arii,",
     "paragraphs": [
@@ -149,14 +147,14 @@ window.ADVENT_SURPRISES = {
   "4": {
     "day": 4,
     "type": "cancion",
-    "typeLabel": "Canción dedicada",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "Una melodía para pensar en ti",
-    "songTitle": "[Tu canción especial aquí — ej. Perfect / La Vie En Rose]",
-    "artist": "Dedicada especialmente para Arii",
-    "mediaUrl": "",
+    "songTitle": "La gloria eres tu💕",
+    "artist": "Dedicada especialmente para ti mi peque churra✨💕",
+    "mediaUrl": "https://www.youtube.com/watch?v=mskcCXoMFtQ&list=RDgwbmL8UaxAI&index=2",
     "melodyPreset": "romantic",
-    "lyricsQuote": "“Si pudiera elegir una melodía para acompañar este diciembre, sería cualquiera que nos encuentre tomados de la mano.”",
-    "note": "Puedes presionar reproducir para escuchar la cajita musical navideña (o reemplazar `mediaUrl` en data/surprises.js por tu canción favorita).",
+    "lyricsQuote": "“Si pudiera elegir una melodía para acompañar este diciembre y el resto de mi vida, sería la que me suene a que vamos a estar tomados de la mano por siempre hasta el fin de los tiempos💕.”",
+    "note": "te amo lorena, de todo lo que deseo en mi mundo sin duda tu eres todo lo que yo llevo deseando mi vida entera, una mujer como tu con tus hermosos valores y educación, con tu personalidad única y muy singular, con tus detalles que me encantan, con lo femenina y similar que eres conmigo, con lo coqueta y aventada que solo lo demuestras a mi lado, con el amor infinito que tienes para dar sin cansancio y la paciencia que lo pones en práctica en más de una ocasión, te amo ,gracias por ser mi novia y futura esposa✨️💕🫶🏻🥺.",
     "game": {
       "type": "puzzle",
       "title": "Rompecabezas de melodía navideña",
@@ -177,9 +175,9 @@ window.ADVENT_SURPRISES = {
   "5": {
     "day": 5,
     "type": "acertijo",
-    "typeLabel": "Acertijo de amor",
-    "title": "El secreto del farol encendido",
-    "riddle": "No tengo llave ni candado, pero guardo lo más bonito que siento por ti; late fuerte cuando te veo sonreír y brilla en el muñeco de nieve y en el osito junto al árbol de Navidad. ¿Qué soy?",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
+    "title": "El secreto que sabemos sin necesidad de decirlo",
+    "riddle": "No tengo la llave ni el candado, pero guardo aquí lo más bonito que siento por ti bien guardado; cuando pienso en ti se alborota, cuando te veo sonreír se estremece y esta cerca mio pero sin poder tocarlo y obio no soy pookie. ¿Qué sooyy? 💋🫰🏻🫶🏻🥺",
     "acceptedAnswers": [
       "corazon",
       "corazón",
@@ -189,8 +187,8 @@ window.ADVENT_SURPRISES = {
       "un corazón",
       "amor"
     ],
-    "hint": "Pista: Tiene forma de ♡ y aparece en todo nuestro calendario.",
-    "rewardMessage": "¡Exacto, mi amor! Es mi corazón, que es completamente tuyo hoy y siempre ♡",
+    "hint": "Pistaap x bobaa³💕✨️: Lo tengo yo, lo tienes tu y lo tienen los demás, pero sin duda alguna el mio está loco por ti mi amor🥺💕✨️🫶🏻.",
+    "rewardMessage": "¡Exacto mi amor! Es corazoon,al igual que el mio que es completamente tuyo hoy y siempre, te amo coris estare a tu lado miles de vidas solo amandote y protegiendote, eres mi amor mas bonito y sincero♡.",
     "game": {
       "type": "snow-draw",
       "title": "Pincel de nieve navideña",
@@ -201,12 +199,12 @@ window.ADVENT_SURPRISES = {
   "6": {
     "day": 6,
     "type": "minijuego-corazones",
-    "typeLabel": "Mini juego",
-    "title": "Atrapa los corazones navideños",
-    "instructions": "Atrapa 10 corazones luminosos antes de que caigan para desbloquear tu mensaje secreto de hoy.",
+    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
+    "title": "Atrapa los corazoncitos como me atrapaste a mi para estar juntitos toda la vida mii amooorr✨️💕🥺",
+    "instructions": "Atrapa 10 corazones luminosos antes de que caigan para desbloquear tu detallito secreto de este dia💕.",
     "targetScore": 10,
-    "rewardTitle": "¡Lo lograste, campeona! ♡",
-    "rewardMessage": "Así de rápido atrapaste mi corazón desde el primer momento. Gracias por llenar mis días de alegría, Arii.",
+    "rewardTitle": "¡Lo lograstee mii amoorr,bravooooo muuuaaakk💕💋beshitoo pa tiiiii🥺🫶🏻! ♡",
+    "rewardMessage": "Puedes lograr esto y mucho más mi amor, eres una mujer extraordinaria que puede lograr lo que se proponga como lo has echo hasta ahora, cada día demuestras de lo que eres capaz y cada día tengo el privilegio de verlo con mis propios ojos y puedo decirlo encerio,eres una estupenda mujer que da su 101% y cuando te sientes mal no estás haciendo algo malo debes reposar ser perfecta cansa porque ante mi eres la mujer más perfecta que eh podido amar con total locura,te amo lorena,hoy,mñna y siempre serás la dueña de mi corazón, te pertenezco peque💕🫶🏻💗🥺",
     "game": {
       "type": "quote-fill",
       "title": "Completa la frase de Navidad",
