@@ -177,6 +177,7 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 10px;
+      width: max-content;
       max-width: 94vw;
       box-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
       backdrop-filter: blur(4px);
@@ -192,11 +193,33 @@
       font-family: inherit;
       font-size: 0.82rem;
       font-weight: 700;
+      white-space: nowrap;
     }
     #adminBar #adminPublishBtn {
       background: #d9a444;
       color: #1a0a00;
       border-color: #ffd97d;
+    }
+    @media (max-width: 680px) {
+      #adminBar {
+        bottom: 8px;
+        width: calc(100vw - 14px);
+        max-width: 440px;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 6px;
+        padding: 6px 8px;
+        border-radius: 12px;
+      }
+      #adminBar > span {
+        display: none;
+      }
+      #adminBar button {
+        flex: 1 1 auto;
+        padding: 6px 7px;
+        font-size: 0.74rem;
+        text-align: center;
+      }
     }
 
     .gift-tile { position: relative; }

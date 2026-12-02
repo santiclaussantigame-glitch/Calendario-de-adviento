@@ -1813,8 +1813,8 @@ dialog.festive-dialog::backdrop {
   }
 
   .distant-arboles {
-    height: clamp(370px, 46dvh, 470px);
-    transform: scale(1.1);
+    height: clamp(460px, 58dvh, 620px);
+    transform: scale(1.06);
     transform-origin: bottom center;
   }
 
@@ -1830,6 +1830,10 @@ dialog.festive-dialog::backdrop {
     flex-direction: column;
     gap: 12px;
     padding: 8px 12px 36px;
+  }
+
+  body.admin-mode .scene-stage {
+    padding-bottom: 66px;
   }
 
   .calendar-center {
@@ -1854,31 +1858,16 @@ dialog.festive-dialog::backdrop {
     margin: 10px auto 18px;
   }
 
-  /* En móvil/tablet vertical, suelo nevado nivelado bajo árbol, muñeco, cabaña y osito */
+  body.admin-mode .bonus-25-wrap {
+    bottom: 56px;
+  }
+
+  /* En móvil/tablet vertical, personajes integrados directo sobre las montañas sin doble piso */
   .wing-left,
   .wing-right {
     position: relative;
     align-items: flex-end;
     justify-content: flex-end;
-  }
-
-  .wing-left::after,
-  .wing-right::after {
-    content: '';
-    position: absolute;
-    left: -18px;
-    right: -18px;
-    bottom: -8px;
-    height: 46px;
-    border-radius: 50% 50% 0 0 / 26px 26px 0 0;
-    background: radial-gradient(
-      ellipse at 50% 100%,
-      rgba(232, 241, 250, 0.34) 0%,
-      rgba(198, 220, 242, 0.18) 58%,
-      rgba(198, 220, 242, 0) 100%
-    );
-    z-index: 0;
-    pointer-events: none;
   }
 
   .wing-left {
@@ -1946,7 +1935,7 @@ dialog.festive-dialog::backdrop {
 
   .signpost-pole {
     display: block;
-    bottom: -58px;
+    bottom: -36px;
   }
 
   .snowman-and-lantern {
