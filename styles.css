@@ -1813,9 +1813,8 @@ dialog.festive-dialog::backdrop {
   }
 
   .distant-arboles {
-    height: clamp(460px, 58dvh, 620px);
-    transform: scale(1.06);
-    transform-origin: bottom center;
+    height: clamp(640px, 84dvh, 790px);
+    transform: none;
   }
 
   .moon-wrap {
@@ -1926,7 +1925,7 @@ dialog.festive-dialog::backdrop {
   .signpost-left {
     position: absolute;
     left: clamp(92px, 28%, 145px);
-    bottom: 52px;
+    bottom: 42px;
     margin: 0;
     z-index: 3;
     transform: scale(0.84);
@@ -1935,7 +1934,7 @@ dialog.festive-dialog::backdrop {
 
   .signpost-pole {
     display: block;
-    bottom: -36px;
+    bottom: -44px;
   }
 
   .snowman-and-lantern {
