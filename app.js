@@ -200,7 +200,9 @@
 
     let effectiveDay = overrideDay;
     if (effectiveDay === null) {
-      if (now.year > targetYear || (now.year === targetYear && now.month > 12)) {
+      if (window.__ADMIN_UNLOCKED__) {
+        effectiveDay = window.__ADMIN_STAR_DAY__ || 25;
+      } else if (now.year > targetYear || (now.year === targetYear && now.month > 12)) {
         effectiveDay = 25;
       } else if (now.year < targetYear || now.month < 12) {
         effectiveDay = 0; // Antes del 1 de diciembre: vista previa suave visible
