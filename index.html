@@ -46,36 +46,37 @@
         </div>
       </div>
 
-      <!-- Distant Snowy Pine Silhouettes -->
+      <!-- Distant Snowy Pine Silhouettes & Curved Mountain Ridges -->
       <svg class="distant-arboles" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice">
         <defs>
           <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0b1a22"/>
+            <stop offset="0%" stop-color="#0f252e"/>
             <stop offset="100%" stop-color="#071316"/>
           </linearGradient>
           <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0a201b"/>
+            <stop offset="0%" stop-color="#0c261f"/>
             <stop offset="100%" stop-color="#05130f"/>
           </linearGradient>
         </defs>
-        <path d="M0,260 Q280,190 560,245 T1120,235 T1600,255 L1600,420 L0,420 Z" fill="url(#hillFar)"/>
-        <!-- Distant Pines (Left, Center-Left, Center-Right, Right) with natural proportions -->
-        <g fill="#0c231c" opacity="0.9">
+        <path d="M0,255 Q240,165 490,235 Q675,155 805,225 Q935,160 1120,235 Q1365,165 1600,245 L1600,420 L0,420 Z" fill="url(#hillFar)"/>
+        <path d="M0,255 Q240,165 490,235 Q675,155 805,225 Q935,160 1120,235 Q1365,165 1600,245" fill="none" stroke="rgba(195, 228, 240, 0.14)" stroke-width="2"/>
+        <!-- Distant Pines (Left, Center-Left, Center Valley, Center-Right, Right) -->
+        <g fill="#0c231c" opacity="0.92">
           <!-- Left cluster -->
           <polygon points="295,245 340,168 385,245"/>
           <polygon points="306,206 340,138 374,206"/>
           <polygon points="362,252 396,188 430,252"/>
-          <!-- Center-left cluster (visible on mobile & desktop) -->
+          <!-- Center-left cluster -->
           <polygon points="602,254 640,185 678,254"/>
           <polygon points="612,218 640,158 668,218"/>
           <polygon points="668,258 698,200 728,258"/>
-          <!-- Center valley cluster (ensures rich close pines on narrow phones) -->
-          <polygon points="706,262 742,188 778,262"/>
-          <polygon points="716,222 742,164 768,222"/>
-          <polygon points="780,266 808,196 836,266"/>
-          <polygon points="831,260 865,186 899,260"/>
-          <polygon points="841,222 865,168 889,222"/>
-          <!-- Center-right cluster (visible on mobile & desktop) -->
+          <!-- Center valley cluster (visible on mobile & desktop) -->
+          <polygon points="712,262 746,192 780,262"/>
+          <polygon points="722,224 746,168 770,224"/>
+          <polygon points="782,268 808,202 834,268"/>
+          <polygon points="834,262 868,188 902,262"/>
+          <polygon points="844,224 868,170 892,224"/>
+          <!-- Center-right cluster -->
           <polygon points="884,256 918,192 952,256"/>
           <polygon points="932,252 972,178 1012,252"/>
           <polygon points="942,214 972,150 1002,214"/>
@@ -89,13 +90,14 @@
         <g fill="#dbe9f4" opacity="0.38">
           <polygon points="340,138 326,164 354,164"/>
           <polygon points="640,158 628,182 652,182"/>
-          <polygon points="742,164 731,188 753,188"/>
-          <polygon points="865,168 854,191 876,191"/>
+          <polygon points="746,168 735,191 757,191"/>
+          <polygon points="868,170 857,193 879,193"/>
           <polygon points="972,150 959,176 985,176"/>
           <polygon points="1205,144 1192,170 1218,170"/>
           <polygon points="1322,190 1310,212 1334,212"/>
         </g>
-        <path d="M0,335 Q400,285 800,320 T1600,325 L1600,420 L0,420 Z" fill="url(#hillMid)"/>
+        <path d="M0,335 Q250,275 510,318 Q695,255 820,318 Q960,262 1190,318 Q1410,270 1600,325 L1600,420 L0,420 Z" fill="url(#hillMid)"/>
+        <path d="M0,335 Q250,275 510,318 Q695,255 820,318 Q960,262 1190,318 Q1410,270 1600,325" fill="none" stroke="rgba(180, 224, 210, 0.12)" stroke-width="1.8"/>
       </svg>
 
       <!-- Top Hanging String Lights (Festoon Bulbs) -->
