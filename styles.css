@@ -867,7 +867,7 @@ body:not(.admin-mode) .gift-tile:is(.is-available-today, .is-past-available) .gi
 }
 
 /* 2. MODO LECTOR — Ya vistos / abiertos:
-      Trasfondo y borde BLANQUECINO notorio y llamativo */
+      También DORADITOS cálidos para mantener solo dos paletas limpias */
 body:not(.admin-mode) .gift-tile.is-opened::before {
   content: '';
   position: absolute;
@@ -875,15 +875,14 @@ body:not(.admin-mode) .gift-tile.is-opened::before {
   border-radius: 17px;
   background: radial-gradient(
     circle at 50% 48%,
-    rgba(255, 255, 255, 0.72) 0%,
-    rgba(232, 244, 255, 0.44) 48%,
-    rgba(205, 228, 255, 0.18) 74%,
+    rgba(255, 232, 142, 0.56) 0%,
+    rgba(255, 192, 68, 0.34) 48%,
+    rgba(217, 140, 32, 0.14) 74%,
     transparent 92%
   );
   box-shadow:
-    0 0 16px rgba(255, 255, 255, 0.52),
-    0 0 24px rgba(226, 240, 255, 0.34),
-    inset 0 0 10px rgba(255, 255, 255, 0.3);
+    0 0 14px rgba(255, 214, 108, 0.42),
+    inset 0 0 8px rgba(255, 235, 165, 0.24);
   z-index: -1;
   pointer-events: none;
 }
@@ -891,7 +890,7 @@ body:not(.admin-mode) .gift-tile.is-opened::before {
 body:not(.admin-mode) .gift-tile.is-opened .gift-art-svg {
   opacity: 0.99;
   filter:
-    drop-shadow(0 0 10px rgba(255, 255, 255, 0.68))
+    drop-shadow(0 0 8px rgba(255, 216, 110, 0.56))
     drop-shadow(0 5px 9px rgba(0, 0, 0, 0.45));
 }
 
@@ -998,8 +997,8 @@ body.admin-mode .gift-tile .gift-art-svg {
 
 body:not(.admin-mode) .gift-tile.is-day-24.is-opened::before {
   inset: -8px;
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.8) 0%, rgba(232, 244, 255, 0.48) 52%, transparent 80%);
-  box-shadow: 0 0 22px rgba(255, 255, 255, 0.65);
+  background: radial-gradient(circle, rgba(255, 232, 142, 0.68) 0%, rgba(255, 192, 68, 0.38) 52%, transparent 80%);
+  box-shadow: 0 0 20px rgba(255, 214, 108, 0.56);
 }
 
 .gift-tile.is-day-24:hover {
@@ -2051,15 +2050,14 @@ dialog.festive-dialog::backdrop {
   body:not(.admin-mode) .gift-tile.is-opened::before {
     background: radial-gradient(
       circle at 50% 48%,
-      rgba(255, 255, 255, 0.72) 0%,
-      rgba(232, 244, 255, 0.44) 48%,
-      rgba(205, 228, 255, 0.18) 74%,
-      transparent 92%
+      rgba(255, 232, 142, 0.58) 0%,
+      rgba(255, 192, 68, 0.36) 48%,
+      rgba(217, 140, 32, 0.15) 74%,
+      transparent 90%
     );
     box-shadow:
-      0 0 15px rgba(255, 255, 255, 0.52),
-      0 0 22px rgba(226, 240, 255, 0.34),
-      inset 0 0 9px rgba(255, 255, 255, 0.3);
+      0 0 14px rgba(255, 214, 108, 0.44),
+      inset 0 0 8px rgba(255, 235, 165, 0.26);
   }
 
   body.admin-mode .gift-tile::before {
