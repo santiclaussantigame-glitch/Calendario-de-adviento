@@ -13,7 +13,7 @@ window.ADVENT_SURPRISES = {
   "1": {
     "day": 1,
     "type": "carta-sobre",
-    "typeLabel": "Carta en sobre",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "El comienzo de nuestro primer diciembre ",
     "salutation": "Mi amada Arii,",
     "paragraphs": [
@@ -62,9 +62,9 @@ window.ADVENT_SURPRISES = {
   "2": {
     "day": 2,
     "type": "revelado-progresivo",
-    "typeLabel": "Para mi noviecita churraa💕",
-    "title": "Descubre estos pequeños detallitos por los que te amo y adoro con toda mi alma♡",
-    "intro": "Toca cada luz dorada para ir descubriendo una razón especial:",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
+    "title": "7 Detallitos por los que te amo y adoro con toda mi alma.✨💕",
+    "intro": "Pulsa en orden porfavooorr cada detallito especialmente echo para tiip💕:",
     "lines": [
       "1. Por la calidez que transmites y por tu amor incondicional que me das incluso en los días más grises.",
       "2. Por tu forma tan única y tierna de actuar en las circunstancias sea cual sea.",
@@ -72,9 +72,7 @@ window.ADVENT_SURPRISES = {
       "4. Por tu risa que es mi sonido favorito en todo el mundo y tus gestos que me transmiten un sentimiento de paz y calma justo cuando más lo necesito.",
       "5. Por lo mucho que me inspiras a hacer tantas cositas que no hacia antes y por ser mis ganas de ser mejor cada día porque lo quiero contigo no lo quiero con nadie más.",
       "6. Porque estar a tu lado se siente como llegar a casa, me siento en mi lugar seguro me haces sentirme un niño chiquito una vez mas.",
-      "7. Porque pase lo que pase se que estas para mi como yo estoy para ti,incondicionalmente amandote apesar de todo lo malo porque me importa mucho más lo bueno que hemos creado tu y yo.",
-      "8. Amo a la niña que aún permanece dentro de ti y solo sale a mi lado con mucho amor para dar y sobre todo recibir,amoooo.",
-      "9. Y porque haces que esta Navidad en particular sea muy especial y tenga un brillo incomparable tan solo por estar tu presente♡"
+      "7. Y porque haces que esta Navidad en particular sea muy especial y tenga un brillo incomparable tan solo por estar tu presente♡"
     ],
     "game": {
       "type": "memory",
@@ -94,7 +92,7 @@ window.ADVENT_SURPRISES = {
   "3": {
     "day": 3,
     "type": "carta-sobre",
-    "typeLabel": "Carta en sobre",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "Un abrazo guardado en este sobre",
     "salutation": "Para mi Arii,",
     "paragraphs": [
@@ -149,7 +147,7 @@ window.ADVENT_SURPRISES = {
   "4": {
     "day": 4,
     "type": "cancion",
-    "typeLabel": "Canción dedicada",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "Una melodía para pensar en ti",
     "songTitle": "[Tu canción especial aquí — ej. Perfect / La Vie En Rose]",
     "artist": "Dedicada especialmente para Arii",
@@ -177,7 +175,7 @@ window.ADVENT_SURPRISES = {
   "5": {
     "day": 5,
     "type": "acertijo",
-    "typeLabel": "Acertijo de amor",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "El secreto del farol encendido",
     "riddle": "No tengo llave ni candado, pero guardo lo más bonito que siento por ti; late fuerte cuando te veo sonreír y brilla en el muñeco de nieve y en el osito junto al árbol de Navidad. ¿Qué soy?",
     "acceptedAnswers": [
