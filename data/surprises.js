@@ -176,8 +176,8 @@ window.ADVENT_SURPRISES = {
     "day": 5,
     "type": "acertijo",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
-    "title": "El secreto del farol encendido",
-    "riddle": "No tengo llave ni candado, pero guardo lo más bonito que siento por ti; late fuerte cuando te veo sonreír y brilla en el muñeco de nieve y en el osito junto al árbol de Navidad. ¿Qué soy?",
+    "title": "El secreto que sabemos sin necesidad de decirlo",
+    "riddle": "No tengo la llave ni el candado, pero guardo aquí lo más bonito que siento por ti bien guardado; cuando pienso en ti se alborota, cuando te veo sonreír se estremece y esta cerca mio pero sin poder tocarlo y obio no soy pookie. ¿Qué sooyy? 💋🫰🏻🫶🏻🥺",
     "acceptedAnswers": [
       "corazon",
       "corazón",
@@ -187,8 +187,8 @@ window.ADVENT_SURPRISES = {
       "un corazón",
       "amor"
     ],
-    "hint": "Pista: Tiene forma de ♡ y aparece en todo nuestro calendario.",
-    "rewardMessage": "¡Exacto, mi amor! Es mi corazón, que es completamente tuyo hoy y siempre ♡",
+    "hint": "Pistaap x bobaa³💕✨️: Lo tengo yo, lo tienes tu y lo tienen los demás, pero sin duda alguna el mio está loco por ti mi amor🥺💕✨️🫶🏻.",
+    "rewardMessage": "¡Exacto mi amor! Es corazoon,al igual que el mio que es completamente tuyo hoy y siempre, te amo coris estare a tu lado miles de vidas solo amandote y protegiendote, eres mi amor mas bonito y sincero♡.",
     "game": {
       "type": "snow-draw",
       "title": "Pincel de nieve navideña",
@@ -199,12 +199,12 @@ window.ADVENT_SURPRISES = {
   "6": {
     "day": 6,
     "type": "minijuego-corazones",
-    "typeLabel": "Mini juego",
-    "title": "Atrapa los corazones navideños",
-    "instructions": "Atrapa 10 corazones luminosos antes de que caigan para desbloquear tu mensaje secreto de hoy.",
+    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
+    "title": "Atrapa los corazoncitos como me atrapaste a mi para estar juntitos toda la vida mii amooorr✨️💕🥺",
+    "instructions": "Atrapa 10 corazones luminosos antes de que caigan para desbloquear tu detallito secreto de este dia💕.",
     "targetScore": 10,
-    "rewardTitle": "¡Lo lograste, campeona! ♡",
-    "rewardMessage": "Así de rápido atrapaste mi corazón desde el primer momento. Gracias por llenar mis días de alegría, Arii.",
+    "rewardTitle": "¡Lo lograstee mii amoorr,bravooooo muuuaaakk💕💋beshitoo pa tiiiii🥺🫶🏻! ♡",
+    "rewardMessage": "Puedes lograr esto y mucho más mi amor, eres una mujer extraordinaria que puede lograr lo que se proponga como lo has echo hasta ahora, cada día demuestras de lo que eres capaz y cada día tengo el privilegio de verlo con mis propios ojos y puedo decirlo encerio,eres una estupenda mujer que da su 101% y cuando te sientes mal no estás haciendo algo malo debes reposar ser perfecta cansa porque ante mi eres la mujer más perfecta que eh podido amar con total locura,te amo lorena,hoy,mñna y siempre serás la dueña de mi corazón, te pertenezco peque💕🫶🏻💗🥺",
     "game": {
       "type": "quote-fill",
       "title": "Completa la frase de Navidad",
