@@ -1817,114 +1817,33 @@
   }
 
   /* ------------------------------------------------------------------------
-     9B. EFECTO SCROLL FLUIDO EN CELULAR: BONUS 25 + ÁRBOL IMPONENTE
-     Usa smoothstep + interpolación amortiguada (lerp) independiente de FPS
+     9B. CRECIMIENTO FLUIDO DEL ÁRBOL EN CELULAR (IntersectionObserver + CSS)
      ------------------------------------------------------------------------ */
   function setupMobileScrollEffects() {
-    const bonusWrap = document.getElementById('bonus25Wrap');
-    const sceneStage = document.querySelector('.scene-stage');
     const wingLeft = document.querySelector('.wing-left');
-    if (!bonusWrap || !sceneStage || !wingLeft) return;
+    if (!wingLeft || typeof IntersectionObserver === 'undefined') return;
 
-    const smoothstep = (t) => t * t * (3 - 2 * t);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (window.innerWidth > 920 || motionPaused) {
+            wingLeft.classList.remove('is-in-view');
+          } else {
+            wingLeft.classList.toggle('is-in-view', entry.isIntersecting);
+          }
+        }
+      },
+      { threshold: 0.28 }
+    );
+    observer.observe(wingLeft);
 
-    let currentBonusTy = 0;
-    let targetBonusTy = 0;
-    let currentTreeFocus = 0;
-    let targetTreeFocus = 0;
-    let animId = null;
-    let lastTime = 0;
-
-    const computeTargets = () => {
-      if (window.innerWidth > 920 || motionPaused) {
-        targetBonusTy = 0;
-        targetTreeFocus = 0;
-        return;
-      }
-
-      const scrollY = window.scrollY || window.pageYOffset || 0;
-      const vh = window.innerHeight || document.documentElement.clientHeight;
-      const maxScroll = Math.max(1, document.documentElement.scrollHeight - vh);
-
-      const stageRect = sceneStage.getBoundingClientRect();
-      const bonusRect = bonusWrap.getBoundingClientRect();
-      const stageBottomDoc = stageRect.bottom + scrollY;
-      const bonusNaturalTopDoc = (bonusRect.top + scrollY) - currentBonusTy;
-      const bonusHeight = bonusRect.height || 64;
-
-      const targetTopDoc = stageBottomDoc - bonusHeight - 36;
-      const maxTravel = Math.max(0, targetTopDoc - bonusNaturalTopDoc);
-
-      const comfortBottomMargin = 20;
-      const triggerScroll = Math.max(0, bonusNaturalTopDoc + bonusHeight + comfortBottomMargin - vh);
-      const scrollSpan = Math.max(1, maxScroll - triggerScroll);
-
-      if (scrollY <= triggerScroll || maxTravel <= 0) {
-        targetBonusTy = 0;
-      } else {
-        const rawProgress = Math.min(1, Math.max(0, (scrollY - triggerScroll) / scrollSpan));
-        targetBonusTy = smoothstep(rawProgress) * maxTravel;
-      }
-
-      const treeRect = wingLeft.getBoundingClientRect();
-      const treeMidY = treeRect.top + treeRect.height * 0.5;
-      const rawFocus = Math.min(1, Math.max(0, (vh * 0.96 - treeMidY) / (vh * 0.45)));
-      targetTreeFocus = smoothstep(rawFocus);
-    };
-
-    const tick = (now) => {
-      if (!lastTime) lastTime = now;
-      const dt = Math.min(0.05, Math.max(0.001, (now - lastTime) / 1000));
-      lastTime = now;
-
-      if (window.innerWidth > 920 || motionPaused) {
-        currentBonusTy = 0;
-        currentTreeFocus = 0;
-        bonusWrap.style.setProperty('--bonus25-ty', '0px');
-        wingLeft.style.setProperty('--tree-focus', '0');
-        animId = null;
-        lastTime = 0;
-        return;
-      }
-
-      const bonusAlpha = 1 - Math.exp(-12 * dt);
-      const treeAlpha = 1 - Math.exp(-8.5 * dt);
-
-      currentBonusTy += (targetBonusTy - currentBonusTy) * bonusAlpha;
-      currentTreeFocus += (targetTreeFocus - currentTreeFocus) * treeAlpha;
-
-      const bonusDone = Math.abs(targetBonusTy - currentBonusTy) < 0.15;
-      const treeDone = Math.abs(targetTreeFocus - currentTreeFocus) < 0.002;
-      if (bonusDone) currentBonusTy = targetBonusTy;
-      if (treeDone) currentTreeFocus = targetTreeFocus;
-
-      bonusWrap.style.setProperty('--bonus25-ty', `${currentBonusTy.toFixed(2)}px`);
-      wingLeft.style.setProperty('--tree-focus', currentTreeFocus.toFixed(4));
-
-      if (bonusDone && treeDone) {
-        animId = null;
-        lastTime = 0;
-      } else {
-        animId = requestAnimationFrame(tick);
-      }
-    };
-
-    const onTrigger = () => {
-      computeTargets();
-      if (!animId) {
-        lastTime = 0;
-        animId = requestAnimationFrame(tick);
-      }
-    };
-
-    window.addEventListener('scroll', onTrigger, { passive: true });
-    window.addEventListener('resize', onTrigger, { passive: true });
-    window.addEventListener('load', onTrigger);
-    computeTargets();
-    currentBonusTy = targetBonusTy;
-    currentTreeFocus = targetTreeFocus;
-    bonusWrap.style.setProperty('--bonus25-ty', `${currentBonusTy.toFixed(2)}px`);
-    wingLeft.style.setProperty('--tree-focus', currentTreeFocus.toFixed(4));
+    window.addEventListener(
+      'resize',
+      () => {
+        if (window.innerWidth > 920) wingLeft.classList.remove('is-in-view');
+      },
+      { passive: true }
+    );
   }
 
   /* ------------------------------------------------------------------------

@@ -40,7 +40,7 @@ body {
   color: var(--text-warm);
   background:
     radial-gradient(ellipse at 50% 0%, #143242 0%, #0a1b20 42%, #05110d 100%);
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
 }
 
@@ -110,7 +110,7 @@ body {
   flex-direction: column;
   justify-content: space-between;
   padding-top: 6px;
-  overflow: hidden;
+  overflow-x: clip;
   isolation: isolate;
 }
 
@@ -1826,24 +1826,32 @@ dialog.festive-dialog::backdrop {
   }
 
   .scene-stage {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 12px;
-    padding: 8px 12px 112px;
+    padding: 8px 12px 36px;
   }
 
   .calendar-center {
+    display: contents;
+  }
+
+  .calendar-board {
     order: 1;
     width: 100%;
     max-width: 620px;
     margin: 0 auto;
   }
 
+  /* Sticky nativo en compositor GPU: cero tirones al deslizar y descansa al final debajo de todo */
   .bonus-25-wrap {
-    position: relative;
-    z-index: 12;
-    margin-top: 14px;
-    will-change: transform;
-    transform: translate3d(0, var(--bonus25-ty, 0px), 0);
+    order: 4;
+    position: sticky;
+    bottom: 16px;
+    z-index: 15;
+    width: 100%;
+    max-width: 620px;
+    margin: 10px auto 18px;
   }
 
   /* En móvil/tablet vertical, suelo nevado nivelado bajo árbol, muñeco, cabaña y osito */
@@ -1907,11 +1915,14 @@ dialog.festive-dialog::backdrop {
     bottom: 2px;
     width: 175px;
     opacity: 0.98;
+    filter: none;
     transform-origin: 42% 100%;
-    will-change: transform;
-    transform:
-      translate3d(calc(var(--tree-focus, 0) * 26px), 0px, 0)
-      scale(calc(1 + var(--tree-focus, 0) * 0.22));
+    transform: translate3d(0, 0, 0) scale(1);
+    transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .wing-left.is-in-view .big-tree-left {
+    transform: translate3d(26px, 0, 0) scale(1.2);
   }
 
   .cabin-and-tree {
