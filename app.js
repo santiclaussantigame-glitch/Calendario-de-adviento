@@ -1820,27 +1820,27 @@
      9B. CRECIMIENTO FLUIDO DEL ÁRBOL EN CELULAR (IntersectionObserver + CSS)
      ------------------------------------------------------------------------ */
   function setupMobileScrollEffects() {
-    const wingLeft = document.querySelector('.wing-left');
-    if (!wingLeft || typeof IntersectionObserver === 'undefined') return;
+    const floorPair = document.getElementById('wingsFloorPair');
+    if (!floorPair || typeof IntersectionObserver === 'undefined') return;
 
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
           if (window.innerWidth > 920 || motionPaused) {
-            wingLeft.classList.remove('is-in-view');
+            floorPair.classList.remove('is-in-view');
           } else {
-            wingLeft.classList.toggle('is-in-view', entry.isIntersecting);
+            floorPair.classList.toggle('is-in-view', entry.isIntersecting);
           }
         }
       },
-      { threshold: 0.28 }
+      { threshold: 0.25 }
     );
-    observer.observe(wingLeft);
+    observer.observe(floorPair);
 
     window.addEventListener(
       'resize',
       () => {
-        if (window.innerWidth > 920) wingLeft.classList.remove('is-in-view');
+        if (window.innerWidth > 920) floorPair.classList.remove('is-in-view');
       },
       { passive: true }
     );

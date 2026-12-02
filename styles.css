@@ -470,8 +470,14 @@ body {
   z-index: 8;
 }
 
+.wings-floor-pair {
+  display: contents;
+}
+
 /* Ala Izquierda */
 .wing-left {
+  grid-column: 1;
+  grid-row: 1;
   position: relative;
   min-height: 480px;
   display: flex;
@@ -574,6 +580,8 @@ body {
 
 /* Ala Derecha */
 .wing-right {
+  grid-column: 3;
+  grid-row: 1;
   position: relative;
   min-height: 480px;
   display: flex;
@@ -642,6 +650,8 @@ body {
    TABLERO CENTRAL DEL CALENDARIO (24 REGALOS ÚNICOS + BONUS 25)
    ========================================================================== */
 .calendar-center {
+  grid-column: 2;
+  grid-row: 1;
   position: relative;
   z-index: 10;
   display: flex;
@@ -1820,7 +1830,7 @@ dialog.festive-dialog::backdrop {
   }
 
   .distant-arboles {
-    height: clamp(640px, 84dvh, 790px);
+    height: clamp(470px, 64dvh, 580px);
     transform: none;
   }
 
@@ -1834,12 +1844,12 @@ dialog.festive-dialog::backdrop {
   .scene-stage {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    padding: 8px 12px 36px;
+    gap: 10px;
+    padding: 8px 10px 24px;
   }
 
   body.admin-mode .scene-stage {
-    padding-bottom: 66px;
+    padding-bottom: 62px;
   }
 
   .calendar-center {
@@ -1853,111 +1863,125 @@ dialog.festive-dialog::backdrop {
     margin: 0 auto;
   }
 
+  /* En celular, árbol+muñeco (izquierda) y cabaña+osito (derecha) al MISMO nivel horizontal */
+  .wings-floor-pair {
+    order: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    width: 100%;
+    max-width: 620px;
+    margin: 8px auto 0;
+    position: relative;
+  }
+
   /* Sticky nativo en compositor GPU: cero tirones al deslizar y descansa al final debajo de todo */
   .bonus-25-wrap {
-    order: 4;
+    order: 3;
     position: sticky;
-    bottom: 16px;
+    bottom: 14px;
     z-index: 15;
     width: 100%;
     max-width: 620px;
-    margin: 10px auto 18px;
+    margin: 6px auto 14px;
   }
 
   body.admin-mode .bonus-25-wrap {
     bottom: 56px;
   }
 
-  /* En móvil/tablet vertical, personajes integrados directo sobre las montañas sin doble piso */
   .wing-left,
   .wing-right {
+    grid-column: auto;
+    grid-row: auto;
     position: relative;
+    min-height: 300px;
     align-items: flex-end;
-    justify-content: flex-end;
   }
 
   .wing-left {
-    order: 2;
-    width: 100%;
-    max-width: 620px;
-    margin: 0 auto;
-    min-height: 335px;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: flex-end;
-    align-items: flex-end;
-    gap: 8px;
-    padding: 20px 6px 10px 142px;
+    justify-content: flex-start;
+    padding: 0 0 0 4px;
   }
 
   .wing-right {
-    order: 3;
-    width: 100%;
-    max-width: 620px;
-    margin: 0 auto;
-    min-height: 240px;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    align-items: flex-end;
-    gap: 10px;
-    padding: 12px 115px 10px 6px;
+    justify-content: flex-end;
+    padding: 0 4px 0 0;
   }
 
   .big-tree-left {
     position: absolute;
-    left: -16px;
-    bottom: 2px;
-    width: 175px;
+    left: -24px;
+    bottom: 0;
+    width: 168px;
     opacity: 0.98;
     filter: none;
-    transform-origin: 42% 100%;
+    transform-origin: 40% 100%;
     transform: translate3d(0, 0, 0) scale(1);
     transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .wing-left.is-in-view .big-tree-left {
-    transform: translate3d(26px, 0, 0) scale(1.2);
+  .wings-floor-pair.is-in-view .big-tree-left {
+    transform: translate3d(14px, 0, 0) scale(1.16);
   }
 
   .cabin-and-tree {
     position: absolute;
-    right: -18px;
+    right: -24px;
     top: auto;
     bottom: 2px;
-    width: 165px;
+    width: 162px;
     opacity: 0.96;
   }
 
   .signpost-left {
     position: absolute;
-    left: clamp(92px, 28%, 145px);
-    bottom: 42px;
+    left: 62px;
+    bottom: 34px;
     margin: 0;
     z-index: 3;
-    transform: scale(0.84);
+    transform: scale(0.68);
     transform-origin: bottom center;
   }
 
   .signpost-pole {
     display: block;
-    bottom: -44px;
+    bottom: -52px;
   }
 
   .snowman-and-lantern {
-    margin-bottom: 0;
+    margin: 0 0 -2px 2px;
+    gap: 0;
+  }
+
+  .snowman-svg {
+    width: 92px;
+  }
+
+  .lantern-wrap {
+    width: 42px;
+    margin-left: -10px;
+    margin-bottom: 4px;
   }
 
   .teddy-and-sign {
-    margin-bottom: 0;
+    margin: 0 4px -2px 0;
   }
+
+  .teddy-svg {
+    width: 102px;
+  }
+
+  .bear-wooden-sign {
+    margin-top: -32px;
+    padding: 5px 10px;
+  }
+
+  .bear-sign-line1 { font-size: 0.78rem; }
+  .bear-sign-line2 { font-size: 0.9rem; }
 
   .ground-gifts-left { left: 2%; width: 135px; }
   .ground-gifts-right { right: 2%; width: 135px; }
-
-  .bear-wooden-sign {
-    margin-top: -20px;
-  }
 }
 
 @media (max-width: 620px) {
@@ -2042,16 +2066,16 @@ dialog.festive-dialog::backdrop {
   }
 
   .snowman-svg {
-    width: 112px;
+    width: 88px;
   }
 
   .lantern-wrap {
-    width: 54px;
-    margin-left: -12px;
+    width: 40px;
+    margin-left: -10px;
   }
 
   .teddy-svg {
-    width: 146px;
+    width: 98px;
   }
 
   .memory-grid {
