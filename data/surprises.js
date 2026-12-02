@@ -62,8 +62,8 @@ window.ADVENT_SURPRISES = {
   "2": {
     "day": 2,
     "type": "revelado-progresivo",
-    "typeLabel": "Mensaje progresivo",
-    "title": "7 pequeños motivos por los que te adoro",
+    "typeLabel": "Para mi noviecita churraa💕",
+    "title": "Descubre estos pequeños detallitos por los que te amo y adoro con toda mi alma♡",
     "intro": "Toca cada luz dorada para ir descubriendo una razón especial:",
     "lines": [
       "1. Por la calidez que transmites y por tu amor incondicional que me das incluso en los días más grises.",
@@ -72,7 +72,9 @@ window.ADVENT_SURPRISES = {
       "4. Por tu risa que es mi sonido favorito en todo el mundo y tus gestos que me transmiten un sentimiento de paz y calma justo cuando más lo necesito.",
       "5. Por lo mucho que me inspiras a hacer tantas cositas que no hacia antes y por ser mis ganas de ser mejor cada día porque lo quiero contigo no lo quiero con nadie más.",
       "6. Porque estar a tu lado se siente como llegar a casa, me siento en mi lugar seguro me haces sentirme un niño chiquito una vez mas.",
-      "7. Y porque haces que esta Navidad en particular sea muy especial y tenga un brillo incomparable tan solo por estar tu presente♡"
+      "7. Porque pase lo que pase se que estas para mi como yo estoy para ti,incondicionalmente amandote apesar de todo lo malo porque me importa mucho más lo bueno que hemos creado tu y yo.",
+      "8. Amo a la niña que aún permanece dentro de ti y solo sale a mi lado con mucho amor para dar y sobre todo recibir,amoooo.",
+      "9. Y porque haces que esta Navidad en particular sea muy especial y tenga un brillo incomparable tan solo por estar tu presente♡"
     ],
     "game": {
       "type": "memory",
