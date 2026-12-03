@@ -262,16 +262,18 @@ window.ADVENT_SURPRISES = {
         "options": [
           "Chocolate caliente y películas",
           "Postre navideño y música suave",
-          "Paseo nocturno viendo luces"
+          "Paseo nocturno viendo luces",
+          "todas las anteriores?¡"
         ]
       },
       {
         "id": "q2",
         "prompt": "2. ¿Qué detalle te derrite más el corazón?",
         "options": [
-          "Una carta escrita a mano",
-          "Un abrazo sorpresa largo",
-          "Una canción dedicada"
+          "Una carta escrita a mano super sincera",
+          "Un abrazo sorpresa largo casi interminable",
+          "Una canción dedicada propia o referente",
+          "Comidita que llena el estomago y el corazón"
         ]
       },
       {
@@ -280,11 +282,12 @@ window.ADVENT_SURPRISES = {
         "options": [
           "Calma y ternura",
           "Risas y complicidad",
-          "Magia y mucho amor"
+          "Magia y mucho amor",
+          "Vista mágica e inolvidable"
         ]
       }
     ],
-    "finalNote": "¡Guardado! Prometo tomar en cuenta cada una de tus elecciones para consentirte como mereces ♡",
+    "finalNote": "¡Guardado! Prometo tomar en cuenta cada una de tus preferencias para consentirte como te lo mereces mi amor,bechitoooo muaaaakkkk💋💕✨♡",
     "game": {
       "type": "tree-shake",
       "title": "Agita el árbol de Navidad",
