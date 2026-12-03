@@ -93,13 +93,12 @@ window.ADVENT_SURPRISES = {
     "day": 3,
     "type": "carta-sobre",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
-    "title": "Un abrazo guardado en este sobre",
-    "salutation": "Para mi Arii,",
+    "title": "",
+    "salutation": "Para mi noviecita, mi peque, mi mejor amiga y mi esposita💕💗✨️🥺",
     "paragraphs": [
-      "Si hoy pudieras abrir este sobre en persona, lo primero que saldría de aquí sería un abrazo largo, de esos que reinician el alma y calman cualquier cansancio.",
-      "Quise dejarte estas líneas para recordarte que siempre tienes mis brazos abiertos esperándote con todo mi cariño."
+      "Si hoy pudieras abrir este sobre en persona, lo primero que saldría de aquí sería un abrazo largo, de esos que se quedan grabados en el cuerpo, en la mente y en el alma,nunca me podré cansar de llamarte mi novia,eres mi todo mi peque hermosa, eres lo más lindo que me pasó en mi vida, significas mucho para este niño,eres mi todo mi amor,te amo cmo no te lo imaginas mi cielo,quiero hacerte la mujer mas feliz de todo el mundo, quiero que seas la mami más orgullosa que existe, haré lo posible para que me amesss muuuchooo maaass cada día mi princesaa,te adoro corazon de melon,te amo lorena💕🥺🥺"
     ],
-    "closing": "Con un abrazo infinito, Santi ♡",
+    "closing": "Con un beso y abrazo súper fuerte e infinito,Tu santi que te ama muuuchoo ♡💗💕",
     "game": {
       "type": "treasure",
       "title": "Caza del tesoro junto al árbol",
