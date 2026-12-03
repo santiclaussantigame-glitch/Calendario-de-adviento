@@ -232,15 +232,15 @@ window.ADVENT_SURPRISES = {
   "7": {
     "day": 7,
     "type": "promesas-estrellas",
-    "typeLabel": "Promesas",
-    "title": "Cinco estrellas, cinco promesas",
-    "intro": "Toca cada estrella de la noche para encender una promesa para nosotros:",
+    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
+    "title": "promesas para ti mi peque",
+    "intro": "Toca cada lucecita para descubrir su contenido y puedas leerlo,todo esta echo con mucho amor porque lo hize pensando en ti mi amor💕✨🥺",
     "promises": [
-      "Cuidar tu sonrisa con paciencia, ternura y detalles sinceros.",
-      "Escucharte siempre con el corazón abierto, en los días buenos y en los difíciles.",
-      "Seguir creando recuerdos bonitos juntos, paso a paso.",
-      "Recordarte lo valiosa y especial que eres, incluso cuando lo olvides.",
-      "Elegirte con amor cada nuevo día."
+      "Cuidar, amar y apreciar tu sonrisa con paciencia, ternura y detalles sinceros.",
+      "Escucharte siempre con el corazón abierto, siempre viendo tu posición y no solo la mía, así en los días buenos y en los malos.",
+      "Seguir creando recuerdos bonitos juntos, paso a paso a nuestro hermoso ritmo con amor y paciencia.",
+      "Recordarte lo valiosa y especial que eres obio no me refiero a lo loca y aun así si fuera amooo e incluso si llegases a dudarlo te lo recordaría las veces que sean necesarias no importa cuanto lo olvides mientras yo siga vivo tendrás una personita mas que te desea lo mejor del mundo.",
+      "Elegirte con amor cada nuevo día de nuestra relacion hacerte recordar que eres la única en mi vida y en mi mundo, que cualquier otra zorra tendrá que superar tu amor para demostrar algo y ambos sabemos que eso es imposible mi amor porque tu si amas y me amas bonito y agradezco mucho tu existencia tan bonita a tus papis y a ti por llegar a mi futuro sana y salva💕✨🥺."
     ],
     "game": {
       "type": "maze",
