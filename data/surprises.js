@@ -94,7 +94,7 @@ window.ADVENT_SURPRISES = {
     "type": "carta-sobre",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "Un abrazo guardado en este sobre",
-    "salutation": "Para mi señorita enamorada, mi mejor amiga y mi esposita: Arelis Lorena Condori Rodriguez💕",
+    "salutation": "Para mi Arii,",
     "paragraphs": [
       "Si hoy pudieras abrir este sobre en persona, lo primero que saldría de aquí sería un abrazo largo, de esos que reinician el alma y calman cualquier cansancio.",
       "Quise dejarte estas líneas para recordarte que siempre tienes mis brazos abiertos esperándote con todo mi cariño."
