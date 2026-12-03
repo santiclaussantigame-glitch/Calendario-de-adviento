@@ -94,9 +94,9 @@ window.ADVENT_SURPRISES = {
     "type": "carta-sobre",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "Echo con mucho amor para ti mi lore💕✨",
-    "salutation": "Para la madre de mis hijos, mi fiel y hermosa señorita enamorada y futura esposa orgullosa de 5 hijitos bien chulos con la mamá y papá💕💗✨️🥺",
+    "salutation": "Para la madre de mis hijos, mi fiel y hermosa señorita enamorada y futura mami orgullosa de 5 hijitos bien chulos con la mamá y papá💕💗✨️🥺",
     "paragraphs": [
-      "Si hoy pudieras abrir este sobre en persona, lo primero que saldría de aquí sería un abrazo largo, de esos que se quedan grabados en el cuerpo, en la mente y en el alma,nunca me podré cansar de llamarte mi novia,eres mi todo mi peque hermosa, eres lo más lindo que me pasó en mi vida, significas mucho para este niño,eres mi todo mi amor,te amo cmo no te lo imaginas mi cielo,quiero hacerte la mujer mas feliz de todo el mundo, quiero que seas la mami más orgullosa que existe, haré lo posible para que me amesss muuuchooo maaass cada día mi princesaa,te adoro corazon de melon,te amo lorena💕🥺🥺"
+      "Ayy lorena cuanto te amo mi peque es indescriptible, sabrás que santi es una persona que llega a ver todo de una manera simple, que santi puede pasarse de bobo y sacarte una lagrima que no te mereces que conozcan tus mejillas, sabrás también como son los ánimos de santi y que puede querer cuando esta de un humorcito insoportable, miraa ve, sabes ya casi todo de santi haz visto cmo se porta santi solo por ti, la paciencia y su amor que saca incontables veces demuestra mucho mas que un te amo, es algo de notar y de apreciar que lo tienes solo para ti coris"
     ],
     "closing": "De tu niño chiquito que te ama mucho muuchoo muuuchooo,muuuuaaakkkk💋✨💗💕",
     "game": {
