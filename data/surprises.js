@@ -176,7 +176,7 @@ window.ADVENT_SURPRISES = {
     "type": "acertijo",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "El secreto que sabemos sin necesidad de decirlo",
-    "riddle": "No tengo la llave ni el candado, pero guardo aquí lo más bonito que siento por ti bien guardado; cuando pienso en ti se alborota, cuando te veo sonreír se estremece y esta cerca mio pero sin poder tocarlo y obio no soy pookie. ¿Qué sooyy? 💋🫰🏻🫶🏻🥺",
+    "riddle": "No tengo la llave ni el candado, pero guardo aquí lo más bonito que siento por ti bien cuidado; cuando pienso en ti se alborota, cuando te veo sonreír se estremece y esta cerca mio pero sin poder tocarlo y obio no soy pookie. ¿Qué sooyy? 💋🫰🏻🫶🏻🥺",
     "acceptedAnswers": [
       "corazon",
       "corazón",
@@ -187,7 +187,7 @@ window.ADVENT_SURPRISES = {
       "amor"
     ],
     "hint": "Pistaap x bobaa³💕✨️: Lo tengo yo, lo tienes tu y lo tienen los demás, pero sin duda alguna el mio está loco por ti mi amor🥺💕✨️🫶🏻.",
-    "rewardMessage": "¡Exacto mi amor! Es corazoon,al igual que el mio que es completamente tuyo hoy y siempre, te amo coris estare a tu lado miles de vidas solo amandote y protegiendote, eres mi amor mas bonito y sincero♡.",
+    "rewardMessage": "¡Exacto mi amor! Es el corazoon,al igual que el mio que es completamente tuyo hoy y siempre, te amo coris estare a tu lado miles de vidas solo amandote y protegiendote, eres mi amor mas bonito y sincero,te amo lorena💕✨♡.",
     "game": {
       "type": "snow-draw",
       "title": "Pincel de nieve navideña",
