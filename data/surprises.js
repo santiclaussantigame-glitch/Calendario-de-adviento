@@ -94,9 +94,9 @@ window.ADVENT_SURPRISES = {
     "type": "carta-sobre",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "Echo con mucho amor para ti mi lore💕✨",
-    "salutation": "Para la madre de mis hijos, mi fiel y hermosa señorita enamorada y futura mami orgullosa de 5 hijitos bien chulos con la mamá y papá💕💗✨️🥺",
+    "salutation": "Para la madre de mis hijos, mi fiel y hermosa señorita enamorada y futura mami orgullosa de 5 hijitos bien chulos como la mamá y papá💕💗✨️🥺",
     "paragraphs": [
-      "Ayy lorena cuanto te amo mi peque es indescriptible, sabrás que santi es una persona que llega a ver todo de una manera simple, que santi puede pasarse de bobo y sacarte una lagrima que no te mereces que conozcan tus mejillas, sabrás también como son los ánimos de santi y que puede querer cuando esta de un humorcito insoportable, miraa ve, sabes ya casi todo de santi haz visto cmo se porta santi solo por ti, la paciencia y su amor que saca incontables veces demuestra mucho mas que un te amo, es algo de notar y de apreciar que lo tienes solo para ti coris"
+      "Ayy lorena cuanto te amo mi peque es indescriptible, sabrás que santi es una persona que llega a ver todo de una manera simple, que santi puede pasarse de bobo y sacarte una lagrima que no te mereces que conozcan tus mejillas, sabrás también como son los ánimos de santi y que puede querer cuando esta de un humorcito insoportable, miraa ve, sabes ya casi todo de santi haz visto cmo se porta santi solo por ti, la paciencia y su amor que saca incontables veces demuestra mucho mas que un te amo, es algo de notar y de apreciar que lo tienes solo para ti coris,si solo para ti en verdad soy todo tuyo mi cuerpo,alma y corazon de pertenecen tenlo por seguro todos los dias pienso en ti cmo no te lo puedes siquiera pensar te amo agradezo muchoo que hayas descubierto a este niño que le faltaba un amor tan puro y sincero justo cmo el tuyo mi reina, te amo lore💕✨."
     ],
     "closing": "De tu niño chiquito que te ama mucho muuchoo muuuchooo,muuuuaaakkkk💋✨💗💕",
     "game": {
