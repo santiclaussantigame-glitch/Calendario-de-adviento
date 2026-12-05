@@ -94,9 +94,9 @@ window.ADVENT_SURPRISES = {
     "type": "carta-sobre",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "Echo con mucho amor para ti mi lore💕✨",
-    "salutation": "Para la madre de mis hijos, mi fiel y hermosa señorita enamorada y futura mami orgullosa de 5 hijitos bien chulos como la mamá y papá💕💗✨️🥺",
+    "salutation": "Para la madre de mis hijos, mi fiel y hermosa señorita enamorada y futura mami orgullosa de 5 hijitos bien chulos con la mamá y papá💕💗✨️🥺",
     "paragraphs": [
-      "Ayy lorena cuanto te amo mi peque es indescriptible, sabrás que santi es una persona que llega a ver todo de una manera simple, que santi puede pasarse de bobo y sacarte una lagrima que no te mereces que conozcan tus mejillas, sabrás también como son los ánimos de santi y que puede querer cuando esta de un humorcito insoportable, miraa ve, sabes ya casi todo de santi haz visto cmo se porta santi solo por ti, la paciencia y su amor que saca incontables veces demuestra mucho mas que un te amo, es algo de notar y de apreciar que lo tienes solo para ti coris,si solo para ti en verdad soy todo tuyo mi cuerpo,alma y corazon de pertenecen tenlo por seguro todos los dias pienso en ti cmo no te lo puedes siquiera pensar te amo agradezo muchoo que hayas descubierto a este niño que le faltaba un amor tan puro y sincero justo cmo el tuyo mi reina, te amo lore💕✨."
+      "Ayy lorena cuanto te amo mi peque es indescriptible, sabrás que santi es una persona que llega a ver todo de una manera simple, que santi puede pasarse de bobo y sacarte una lagrima que no te mereces que conozcan tus mejillas, sabrás también como son los ánimos de santi y que puede querer cuando esta de un humorcito insoportable, miraa ve, sabes ya casi todo de santi haz visto cmo se porta santi solo por ti, la paciencia y su amor que saca incontables veces demuestra mucho mas que un te amo, es algo de notar y de apreciar que lo tienes solo para ti coris"
     ],
     "closing": "De tu niño chiquito que te ama mucho muuchoo muuuchooo,muuuuaaakkkk💋✨💗💕",
     "game": {
@@ -146,14 +146,14 @@ window.ADVENT_SURPRISES = {
   "4": {
     "day": 4,
     "type": "cancion",
-    "typeLabel": "Para el unico mas sincero amor que tengo, para ti mi niña💕💗.",
-    "title": "Una cancioncita que me hace recordarte cada que la escucho porque es tan hermosa como tu💕✨",
-    "songTitle": "Que...hasta donde te quiero? pueesss 💕💕",
+    "typeLabel": "Para mi noviecita la mas churra💕💗.",
+    "title": "Una melodía para pensar en ti",
+    "songTitle": "La gloria eres tu💕",
     "artist": "Dedicada especialmente para ti mi peque churra✨💕",
-    "mediaUrl": "https://www.youtube.com/watch?v=rYwXfmgNSVI&list=RDrYwXfmgNSVI&start_radio=1",
+    "mediaUrl": "https://www.youtube.com/watch?v=mskcCXoMFtQ&list=RDgwbmL8UaxAI&index=2",
     "melodyPreset": "romantic",
-    "lyricsQuote": "Si tuviese que decir cual cancion me hace soñar un futuro contigo seria esta, sin duda alguna transmite mucho mas de lo que se oye tal cual mi amor por ti, podre decir mil y una vez que te amo mucho mas de lo que tu te imaginas pero cmo la cancion en verdad en persona seria otrap cositap, siento que no podria parar un solo segundo lejos de tu lado no sere el mas empalagoso pero por ti mi vuelvo chicle a tus pies mi amor,no quisiera separme de ti ningun segundo de nuestra vida coriiss,te amooooo muuuchoooooo corazooonn de meloonnn🩷💕🥺✨",
-    "note": "Mi cielito lindo, quiero que sepas mediante la musica cuanto siento y aun puedo llegar a sentir por ti, cada dia te amo mucho mas que ayer, cada momento a tu lado es muy importante pese a mi cabecita que prefiere guardar cositas diferentes a las tuyas mi sentir puedo atreverme a decir que es muuuchooo mas queee el tuyooo porque es verdad y no tengo duda alguna de ello, te amo x mil motivos mas de los cuales tus crees, te amo de aqui hasta andromeda mi bb hermosha,te quiero y te amo mucho mi niña tiquita eres mi mundo entero lorena,podria confiar en ti con los ojos cerrados si me lo pidieses porque te amo y se que es lo que sientes por mii,muchoooo amooorrr y gaaannnaassss obiiiiiii🥺💗💕, verdad amor?.muuaaakkk💋💕✨",
+    "lyricsQuote": "“Si pudiera elegir una melodía para acompañar este diciembre y el resto de mi vida, sería la que me suene a que vamos a estar tomados de la mano por siempre hasta el fin de los tiempos💕.”",
+    "note": "te amo lorena, de todo lo que deseo en mi mundo sin duda tu eres todo lo que yo llevo deseando mi vida entera, una mujer como tu con tus hermosos valores y educación, con tu personalidad única y muy singular, con tus detalles que me encantan, con lo femenina y similar que eres conmigo, con lo coqueta y aventada que solo lo demuestras a mi lado, con el amor infinito que tienes para dar sin cansancio y la paciencia que lo pones en práctica en más de una ocasión, te amo ,gracias por ser mi novia y futura esposa✨️💕🫶🏻🥺.",
     "game": {
       "type": "puzzle",
       "title": "Rompecabezas de melodía navideña",
@@ -240,7 +240,8 @@ window.ADVENT_SURPRISES = {
       "Escucharte siempre con el corazón abierto, siempre viendo tu posición y no solo la mía, así en los días buenos y en los malos.",
       "Seguir creando recuerdos bonitos juntos, paso a paso a nuestro hermoso ritmo con amor y paciencia.",
       "Recordarte lo valiosa y especial que eres obio no me refiero a lo loca y aun así si fuera amooo e incluso si llegases a dudarlo te lo recordaría las veces que sean necesarias no importa cuanto lo olvides mientras yo siga vivo tendrás una personita mas que te desea lo mejor del mundo.",
-      "Elegirte con amor cada nuevo día de nuestra relacion hacerte recordar que eres la única en mi vida y en mi mundo, que cualquier otra zorra tendrá que superar tu amor para demostrar algo y ambos sabemos que eso es imposible mi amor porque tu si amas y me amas bonito y agradezco mucho tu existencia tan bonita a tus papis y a ti por llegar a mi futuro sana y salva💕✨🥺."
+      "Elegirte con amor cada nuevo día de nuestra relacion hacerte recordar que eres la única en mi vida y en mi mundo, que cualquier otra zorra tendrá que superar tu amor para demostrar algo y ambos sabemos que eso es imposible mi amor porque tu si amas y me amas bonito y agradezco mucho tu existencia tan bonita a tus papis y a ti por llegar a mi futuro sana y salva💕✨🥺.",
+      "Quedarme en este lugar tan hermoso que conoci al estar a tu lado, sinceramente amarte cada dia lo siento un privilegio del cual no pienso que nadie mas tenga la oportunidad de conocerlo mientras yo siga vivo y no para atormertarte cada dia ,sino para demostrarte cada dia porque te digo que yo lo merezco cada dia hacer el intento de enamorarte de una manera diferente y hacerte saber cuanto te amo ¿porque? PORQUE YO TE AMO LORENA,TE AMO CON TODA MI ALMA,ERES EL AMOR DE MI VIDA💕✨🥺"
     ],
     "game": {
       "type": "maze",
@@ -252,9 +253,9 @@ window.ADVENT_SURPRISES = {
   "8": {
     "day": 8,
     "type": "pregunta-interactiva",
-    "typeLabel": "Pregunta para ti",
-    "title": "Nuestro cuestionario de Navidad",
-    "intro": "Responde estas tres preguntas para planear nuestro momento perfecto de diciembre (tus respuestas quedan guardadas aquí):",
+    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
+    "title": "examen pa tii mi amor💕💞",
+    "intro": "Responde estas tres preguntas para planear nuestro momento perfecto 💕🥺✨",
     "questions": [
       {
         "id": "q1",
@@ -283,11 +284,11 @@ window.ADVENT_SURPRISES = {
           "Calma y ternura",
           "Risas y complicidad",
           "Magia y mucho amor",
-          "Vista mágica e inolvidable"
+          "Mirador mágico e inolvidable"
         ]
       }
     ],
-    "finalNote": "¡Guardado! Prometo tomar en cuenta cada una de tus preferencias para consentirte como te lo mereces mi amor,bechitoooo muaaaakkkk💋💕✨♡",
+    "finalNote": "¡Guardadooo! Prometo tomar en cuenta cada una de tus preferencias para consentirte como te lo mereces mi amor,bechitoooo muaaaakkkk💋💕✨♡",
     "game": {
       "type": "tree-shake",
       "title": "Agita el árbol de Navidad",
