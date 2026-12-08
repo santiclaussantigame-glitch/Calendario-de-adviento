@@ -300,11 +300,11 @@ window.ADVENT_SURPRISES = {
   "9": {
     "day": 9,
     "type": "audio",
-    "typeLabel": "Mensaje de voz",
-    "title": "Palabras susurradas para ti",
+    "typeLabel": "la mi noviecita",
+    "title": "Unas sinceras palabras para ti mi amor",
     "audioLabel": "Nota de voz navideña para Arii",
     "mediaUrl": "",
-    "transcript": "“Hola, mi amor. Si hoy tuviste un día largo, respira hondo y recuerda que aquí tienes a alguien que te piensa con muchísimo cariño, que admira todo lo que eres y que siempre está haciendo fuerza por verte feliz.”",
+    "transcript": "te amo",
     "game": {
       "type": "memory",
       "title": "Memoria dulce de invierno",
