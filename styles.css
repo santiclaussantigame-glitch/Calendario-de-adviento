@@ -1848,7 +1848,7 @@ dialog.festive-dialog::backdrop {
   }
 
   .distant-arboles {
-    height: clamp(860px, 114dvh, 980px);
+    height: clamp(950px, 126dvh, 1080px);
     transform: none;
   }
 
