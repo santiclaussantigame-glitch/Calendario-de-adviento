@@ -93,13 +93,12 @@ window.ADVENT_SURPRISES = {
     "day": 3,
     "type": "carta-sobre",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
-    "title": "Un abrazo guardado en este sobre",
-    "salutation": "Para mi Arii,",
+    "title": "Echo con mucho amor para ti mi lore💕✨",
+    "salutation": "Para la madre de mis hijos, mi fiel y hermosa señorita enamorada y futura mami orgullosa de 5 hijitos bien chulos con la mamá y papá💕💗✨️🥺",
     "paragraphs": [
-      "Si hoy pudieras abrir este sobre en persona, lo primero que saldría de aquí sería un abrazo largo, de esos que reinician el alma y calman cualquier cansancio.",
-      "Quise dejarte estas líneas para recordarte que siempre tienes mis brazos abiertos esperándote con todo mi cariño."
+      "Ayy lorena cuanto te amo mi peque es indescriptible, sabrás que santi es una persona que llega a ver todo de una manera simple, que santi puede pasarse de bobo y sacarte una lagrima que no te mereces que conozcan tus mejillas, sabrás también como son los ánimos de santi y que puede querer cuando esta de un humorcito insoportable, miraa ve, sabes ya casi todo de santi haz visto cmo se porta santi solo por ti, la paciencia y su amor que saca incontables veces demuestra mucho mas que un te amo, es algo de notar y de apreciar que lo tienes solo para ti coris"
     ],
-    "closing": "Con un abrazo infinito, Santi ♡",
+    "closing": "De tu niño chiquito que te ama mucho muuchoo muuuchooo,muuuuaaakkkk💋✨💗💕",
     "game": {
       "type": "treasure",
       "title": "Caza del tesoro junto al árbol",
@@ -177,7 +176,7 @@ window.ADVENT_SURPRISES = {
     "type": "acertijo",
     "typeLabel": "Para mi noviecita la mas churra💕💗.",
     "title": "El secreto que sabemos sin necesidad de decirlo",
-    "riddle": "No tengo la llave ni el candado, pero guardo aquí lo más bonito que siento por ti bien guardado; cuando pienso en ti se alborota, cuando te veo sonreír se estremece y esta cerca mio pero sin poder tocarlo y obio no soy pookie. ¿Qué sooyy? 💋🫰🏻🫶🏻🥺",
+    "riddle": "No tengo la llave ni el candado, pero guardo aquí lo más bonito que siento por ti bien cuidado; cuando pienso en ti se alborota, cuando te veo sonreír se estremece y esta cerca mio pero sin poder tocarlo y obio no soy pookie. ¿Qué sooyy? 💋🫰🏻🫶🏻🥺",
     "acceptedAnswers": [
       "corazon",
       "corazón",
@@ -188,7 +187,7 @@ window.ADVENT_SURPRISES = {
       "amor"
     ],
     "hint": "Pistaap x bobaa³💕✨️: Lo tengo yo, lo tienes tu y lo tienen los demás, pero sin duda alguna el mio está loco por ti mi amor🥺💕✨️🫶🏻.",
-    "rewardMessage": "¡Exacto mi amor! Es corazoon,al igual que el mio que es completamente tuyo hoy y siempre, te amo coris estare a tu lado miles de vidas solo amandote y protegiendote, eres mi amor mas bonito y sincero♡.",
+    "rewardMessage": "¡Exacto mi amor! Es el corazoon,al igual que el mio que es completamente tuyo hoy y siempre, te amo coris estare a tu lado miles de vidas solo amandote y protegiendote, eres mi amor mas bonito y sincero,te amo lorena💕✨♡.",
     "game": {
       "type": "snow-draw",
       "title": "Pincel de nieve navideña",
@@ -233,15 +232,16 @@ window.ADVENT_SURPRISES = {
   "7": {
     "day": 7,
     "type": "promesas-estrellas",
-    "typeLabel": "Promesas",
-    "title": "Cinco estrellas, cinco promesas",
-    "intro": "Toca cada estrella de la noche para encender una promesa para nosotros:",
+    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
+    "title": "promesas para ti mi peque",
+    "intro": "Toca cada lucecita para descubrir su contenido y puedas leerlo,todo esta echo con mucho amor porque lo hize pensando en ti mi amor💕✨🥺",
     "promises": [
-      "Cuidar tu sonrisa con paciencia, ternura y detalles sinceros.",
-      "Escucharte siempre con el corazón abierto, en los días buenos y en los difíciles.",
-      "Seguir creando recuerdos bonitos juntos, paso a paso.",
-      "Recordarte lo valiosa y especial que eres, incluso cuando lo olvides.",
-      "Elegirte con amor cada nuevo día."
+      "Cuidar, amar y apreciar tu sonrisa con paciencia, ternura y detalles sinceros.",
+      "Escucharte siempre con el corazón abierto, siempre viendo tu posición y no solo la mía, así en los días buenos y en los malos.",
+      "Seguir creando recuerdos bonitos juntos, paso a paso a nuestro hermoso ritmo con amor y paciencia.",
+      "Recordarte lo valiosa y especial que eres obio no me refiero a lo loca y aun así si fuera amooo e incluso si llegases a dudarlo te lo recordaría las veces que sean necesarias no importa cuanto lo olvides mientras yo siga vivo tendrás una personita mas que te desea lo mejor del mundo.",
+      "Elegirte con amor cada nuevo día de nuestra relacion hacerte recordar que eres la única en mi vida y en mi mundo, que cualquier otra zorra tendrá que superar tu amor para demostrar algo y ambos sabemos que eso es imposible mi amor porque tu si amas y me amas bonito y agradezco mucho tu existencia tan bonita a tus papis y a ti por llegar a mi futuro sana y salva💕✨🥺.",
+      "Quedarme en este lugar tan hermoso que conoci al estar a tu lado, sinceramente amarte cada dia lo siento un privilegio del cual no pienso que nadie mas tenga la oportunidad de conocerlo mientras yo siga vivo y no para atormertarte cada dia ,sino para demostrarte cada dia porque te digo que yo lo merezco cada dia hacer el intento de enamorarte de una manera diferente y hacerte saber cuanto te amo ¿porque? PORQUE YO TE AMO LORENA,TE AMO CON TODA MI ALMA,ERES EL AMOR DE MI VIDA💕✨🥺"
     ],
     "game": {
       "type": "maze",
@@ -253,9 +253,9 @@ window.ADVENT_SURPRISES = {
   "8": {
     "day": 8,
     "type": "pregunta-interactiva",
-    "typeLabel": "Pregunta para ti",
-    "title": "Nuestro cuestionario de Navidad",
-    "intro": "Responde estas tres preguntas para planear nuestro momento perfecto de diciembre (tus respuestas quedan guardadas aquí):",
+    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
+    "title": "examen pa tii mi amor💕💞",
+    "intro": "Responde estas tres preguntas para planear nuestro momento perfecto 💕🥺✨",
     "questions": [
       {
         "id": "q1",
@@ -263,16 +263,18 @@ window.ADVENT_SURPRISES = {
         "options": [
           "Chocolate caliente y películas",
           "Postre navideño y música suave",
-          "Paseo nocturno viendo luces"
+          "Paseo nocturno viendo luces",
+          "todas las anteriores?¡"
         ]
       },
       {
         "id": "q2",
         "prompt": "2. ¿Qué detalle te derrite más el corazón?",
         "options": [
-          "Una carta escrita a mano",
-          "Un abrazo sorpresa largo",
-          "Una canción dedicada"
+          "Una carta escrita a mano super sincera",
+          "Un abrazo sorpresa largo casi interminable",
+          "Una canción dedicada propia o referente",
+          "Comidita que llena el estomago y el corazón"
         ]
       },
       {
@@ -281,11 +283,12 @@ window.ADVENT_SURPRISES = {
         "options": [
           "Calma y ternura",
           "Risas y complicidad",
-          "Magia y mucho amor"
+          "Magia y mucho amor",
+          "Mirador mágico e inolvidable"
         ]
       }
     ],
-    "finalNote": "¡Guardado! Prometo tomar en cuenta cada una de tus elecciones para consentirte como mereces ♡",
+    "finalNote": "¡Guardadooo! Prometo tomar en cuenta cada una de tus preferencias para consentirte como te lo mereces mi amor,bechitoooo muaaaakkkk💋💕✨♡",
     "game": {
       "type": "tree-shake",
       "title": "Agita el árbol de Navidad",
