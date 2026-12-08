@@ -70,12 +70,12 @@
           <polygon points="602,254 640,185 678,254"/>
           <polygon points="612,218 640,158 668,218"/>
           <polygon points="668,258 698,200 728,258"/>
-          <!-- Center valley cluster (visible on mobile & desktop) -->
-          <polygon points="712,262 746,192 780,262"/>
-          <polygon points="722,224 746,168 770,224"/>
-          <polygon points="782,268 808,202 834,268"/>
-          <polygon points="834,262 868,188 902,262"/>
-          <polygon points="844,224 868,170 892,224"/>
+          <!-- Center valley cluster (smaller so they sit cleanly below tree, snowman & lantern) -->
+          <polygon points="718,268 746,214 774,268"/>
+          <polygon points="726,238 746,196 766,238"/>
+          <polygon points="786,272 808,224 830,272"/>
+          <polygon points="840,268 868,212 896,268"/>
+          <polygon points="848,238 868,196 888,238"/>
           <!-- Center-right cluster -->
           <polygon points="884,256 918,192 952,256"/>
           <polygon points="932,252 972,178 1012,252"/>
@@ -90,8 +90,8 @@
         <g fill="#dbe9f4" opacity="0.38">
           <polygon points="340,138 326,164 354,164"/>
           <polygon points="640,158 628,182 652,182"/>
-          <polygon points="746,168 735,191 757,191"/>
-          <polygon points="868,170 857,193 879,193"/>
+          <polygon points="746,196 737,214 755,214"/>
+          <polygon points="868,196 859,214 877,214"/>
           <polygon points="972,150 959,176 985,176"/>
           <polygon points="1205,144 1192,170 1218,170"/>
           <polygon points="1322,190 1310,212 1334,212"/>
@@ -260,8 +260,9 @@
               </linearGradient>
             </defs>
             <circle cx="155" cy="310" r="210" fill="url(#treeGlow)"/>
-            <!-- Tree Trunk -->
-            <rect x="132" y="540" width="38" height="46" rx="5" fill="#422514"/>
+            <!-- Tree Base Shadow & Trunk -->
+            <ellipse cx="151" cy="592" rx="95" ry="12" fill="#06140f" opacity="0.55"/>
+            <rect x="132" y="540" width="38" height="54" rx="5" fill="#422514"/>
             <!-- Tree Tiers -->
             <path d="M135,35 L20,210 Q80,222 140,205 Q205,222 265,205 Z" fill="url(#pineLeft)"/>
             <path d="M138,110 L-5,310 Q75,328 145,305 Q225,328 295,300 Z" fill="url(#pineLeft)"/>
@@ -368,7 +369,7 @@
               </pattern>
             </defs>
             <!-- Shadow -->
-            <ellipse cx="105" cy="252" rx="72" ry="14" fill="#0d1c28" opacity="0.35"/>
+            <ellipse cx="105" cy="252" rx="72" ry="14" fill="#06140f" opacity="0.55"/>
             <!-- Twig Arms -->
             <path d="M46,162 L14,132 M26,144 L15,124 M22,140 L8,144" stroke="#5c3821" stroke-width="5" stroke-linecap="round"/>
             <path d="M164,162 L198,130 M184,144 L196,123 M188,140 L204,142" stroke="#5c3821" stroke-width="5" stroke-linecap="round"/>
@@ -420,6 +421,7 @@
               <line x1="24" y1="40" x2="24" y2="102" stroke="#2a231f" stroke-width="4"/>
               <line x1="66" y1="40" x2="66" y2="102" stroke="#2a231f" stroke-width="4"/>
               <line x1="45" y1="40" x2="45" y2="102" stroke="#2a231f" stroke-width="2" opacity="0.5"/>
+              <ellipse cx="45" cy="116" rx="28" ry="6" fill="#06140f" opacity="0.55"/>
               <rect x="18" y="102" width="54" height="12" rx="3" fill="#2b2420"/>
             </svg>
           </div>

@@ -1970,6 +1970,7 @@ dialog.festive-dialog::backdrop {
   .signpost-pole {
     display: block;
     bottom: -44px;
+    box-shadow: 0 6px 10px rgba(6, 20, 15, 0.55);
   }
 
   .snowman-and-lantern {
