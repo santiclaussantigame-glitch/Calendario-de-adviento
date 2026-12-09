@@ -960,6 +960,34 @@
   }
 
   function renderSurpriseContent(s, container) {
+    if (s.sealed && !window.__ADMIN_UNLOCKED__ && !s._unsealed) {
+      container.innerHTML = `
+        <div class="interactive-card" style="text-align:center;">
+          <div style="font-size:2.2rem;margin-bottom:8px;" aria-hidden="true">🔒✨</div>
+          <p style="margin:0 0 12px;line-height:1.5;">
+            Este regalito está sellado con la clave de editor por ahora ♡
+          </p>
+          <form class="inline-form" id="sealedForm" style="justify-content:center;">
+            <input type="password" class="festive-input" id="sealedKeyInput" placeholder="Clave de editor..." autocomplete="off" required style="max-width:210px;text-align:center;">
+            <button type="submit" class="festive-btn primary-btn">Abrir sello 🔓</button>
+          </form>
+          <div id="sealedFeedback"></div>
+        </div>
+      `;
+      container.querySelector('#sealedForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const val = container.querySelector('#sealedKeyInput').value.trim();
+        if (val === '180726') {
+          s._unsealed = true;
+          renderSurpriseContent(s, container);
+        } else {
+          container.querySelector('#sealedFeedback').innerHTML =
+            '<div class="feedback-note">❌ Clave incorrecta, inténtalo de nuevo.</div>';
+        }
+      });
+      return;
+    }
+
     switch (s.type) {
       case 'carta-sobre': {
         container.innerHTML = `
@@ -1261,7 +1289,7 @@
       }
 
       case 'reto': {
-        const done = readStorage(STORAGE_KEYS.challenge10, false);
+        const done = window.__ADMIN_UNLOCKED__ ? false : readStorage(STORAGE_KEYS.challenge10, false);
         container.innerHTML = `
           <div class="parchment-letter" style="text-align:center;">
             <p style="font-size:1.22rem;">${escapeHtml(s.challenge)}</p>
@@ -1272,7 +1300,9 @@
           </div>
         `;
         container.querySelector('#acceptChallengeBtn').addEventListener('click', (e) => {
-          writeStorage(STORAGE_KEYS.challenge10, true);
+          if (!window.__ADMIN_UNLOCKED__) {
+            writeStorage(STORAGE_KEYS.challenge10, true);
+          }
           e.currentTarget.textContent = '✓ Reto aceptado ♡';
           container.querySelector('#challengeStatus').innerHTML = `<div class="feedback-note" style="color:#4a1d11;background:rgba(168,24,34,0.12);">${escapeHtml(s.completedMessage)}</div>`;
         });

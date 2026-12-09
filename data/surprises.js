@@ -252,6 +252,7 @@ window.ADVENT_SURPRISES = {
   },
   "8": {
     "day": 8,
+    "sealed": true,
     "type": "pregunta-interactiva",
     "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
     "title": "examen pa tii mi amor💕💞",
@@ -299,6 +300,7 @@ window.ADVENT_SURPRISES = {
   },
   "9": {
     "day": 9,
+    "sealed": true,
     "type": "audio",
     "typeLabel": "Mensaje de voz",
     "title": "Palabras susurradas para ti",
