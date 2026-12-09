@@ -300,7 +300,7 @@ window.ADVENT_SURPRISES = {
   "9": {
     "day": 9,
     "type": "audio",
-    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
+    "typeLabel": "la mi noviecita",
     "title": "Unas sinceras palabras para ti mi amor",
     "audioLabel": "Nota de voz navideña para Arii",
     "mediaUrl": "",
@@ -324,10 +324,10 @@ window.ADVENT_SURPRISES = {
     "day": 10,
     "type": "reto",
     "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
-    "title": "Misión dulce del día 10",
-    "challenge": "Hoy el reto es sencillo pero mágico: escríbeme qué es lo que más ilusión te hace de esta Navidad y mándame un “♡” para darte un abrazo virtual inmediato (y uno real apenas nos veamos).",
-    "buttonText": "Acepto el reto ♡",
-    "completedMessage": "¡Reto aceptado! Ya estoy esperando tu mensajito con una sonrisa ♡",
+    "title": "propongme un retito a mi posibilidad obioo",
+    "challenge": "Puedes pedirme lo que este a mi alcanze coriss,sin importar que lo harep, sin emabrgo te someteras a un reto tu tambien¡¡ aceptas??💗💕😘",
+    "buttonText": "Acepto 💕",
+    "completedMessage": "si lo llegas a ver sin mi escribeme el reto por el chat y lo hare en cuanto pueda si es super sencillo mi amor💕💗",
     "game": {
       "type": "trivia",
       "title": "Trivia de películas navideñas",
