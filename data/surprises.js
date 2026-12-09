@@ -300,7 +300,7 @@ window.ADVENT_SURPRISES = {
   "9": {
     "day": 9,
     "type": "audio",
-    "typeLabel": "la mi noviecita",
+    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
     "title": "Unas sinceras palabras para ti mi amor",
     "audioLabel": "Nota de voz navideña para Arii",
     "mediaUrl": "",
@@ -323,7 +323,7 @@ window.ADVENT_SURPRISES = {
   "10": {
     "day": 10,
     "type": "reto",
-    "typeLabel": "Reto romántico",
+    "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
     "title": "Misión dulce del día 10",
     "challenge": "Hoy el reto es sencillo pero mágico: escríbeme qué es lo que más ilusión te hace de esta Navidad y mándame un “♡” para darte un abrazo virtual inmediato (y uno real apenas nos veamos).",
     "buttonText": "Acepto el reto ♡",
