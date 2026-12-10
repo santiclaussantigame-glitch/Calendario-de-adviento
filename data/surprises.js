@@ -252,7 +252,6 @@ window.ADVENT_SURPRISES = {
   },
   "8": {
     "day": 8,
-    "sealed": true,
     "type": "pregunta-interactiva",
     "typeLabel": "Para mi marinovia guapisima💕🫶🏻✨️",
     "title": "examen pa tii mi amor💕💞",
@@ -761,6 +760,7 @@ window.ADVENT_SURPRISES = {
   },
   "21": {
     "day": 21,
+    "sealed": true,
     "type": "cancion",
     "typeLabel": "Melodía de invierno",
     "title": "Noche tranquila junto a ti",
