@@ -560,16 +560,16 @@ window.ADVENT_SURPRISES = {
   "15": {
     "day": 15,
     "type": "ruleta-actividad",
-    "typeLabel": "Actividad juntos",
+    "typeLabel": "Nuestra proxima actividad juntos",
     "title": "Ruleta de planes románticos",
     "intro": "Gira la ruleta mágica para elegir nuestra próxima pequeña aventura navideña juntos:",
     "activities": [
-      "Preparar chocolate caliente juntos y brindar por nosotros",
-      "Salir a caminar mirando las luces navideñas de la ciudad",
-      "Hacer una sesión de fotos espontáneas y divertidas",
-      "Elegir juntos un postre navideño y compartirlo sin prisas",
-      "Escribirnos una cartita corta para abrir el próximo año",
-      "Armar una playlist con nuestras canciones favoritas"
+      "Preparar chocolate caliente juntos y brindar por nuestro futuro lleno de amor.",
+      "Salir a pasear mirando las luces navideñas de la calle o plazitas",
+      "Hacer una sesión de fotos espontáneas y divertidas.",
+      "Elegir juntos un postre navideño y prepararlo para nosotros o para compartir.",
+      "Escribirnos una cartita corta para abrir el próximo año.",
+      "Armar una playlist con nuestras canciones favoritas."
     ],
     "game": {
       "type": "snow-draw",
@@ -587,7 +587,7 @@ window.ADVENT_SURPRISES = {
     "paragraphs": [
       "Ya pasamos la mitad de este calendario, pero lo mejor de diciembre sigue siendo compartir los días contigo.",
       "Quiero aprovechar este sobre para agradecerte por existir, por tu dulzura y por hacer que cada conversación contigo me ilumine el día.",
-      "Falta muy poco para Navidad, y mi mejor regalo ya eres tú."
+      "Falta aun mucho para navidad y yo ya tengo mi mejor regalo que eres tú, por estar hoy en día en mi vida amandome y recibiendo de igual forma mi amor."
     ],
     "closing": "Con muchísimo amor, hoy y siempre ♡",
     "game": {
